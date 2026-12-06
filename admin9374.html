@@ -217,91 +217,90 @@
       background-color: #f1f5f9;
     }
     
-    /* التعديلات الجديدة لحقول إدخال الروابط */
     .url-input-cell {
-  padding: 5px;
-  position: relative;
-  direction: rtl;            /* الاتجاه العام للمحتوى من اليمين */
-  text-align: right;         /* محاذاة النص داخل العنصر */
-}
-
-.url-input {
-  width: 100%;
-  padding: 12px 15px;
-  border: 1px solid #e2e8f0;
-  border-radius: 8px;
-  font-family: inherit;
-  font-size: 0.95rem;
-  text-align: right;         /* محاذاة النص لليمين */
-  direction: rtl;            /* اتجاه الكتابة من اليمين لليسار */
-  transition: var(--transition);
-  background-color: white;
-}
-
-.url-input:focus {
-  outline: none;
-  border-color: var(--primary-color);
-  box-shadow: 0 0 0 2px var(--primary-light);
-}
-
-.img-cell {
-  display: flex;
-  align-items: center;
-  justify-content: flex-start;
-  gap: 15px;
-  direction: rtl;
-  flex-wrap: wrap; /* يسمح بعناصر جديدة في نفس السطر */
-}
-
-.change-image-btn {
-  padding: 0.25rem 0.5rem;
-  font-size: 0.75rem;
-  border-radius: 0.25rem;
-  background-color: #6c757d;
-  color: white;
-  border: none;
-  cursor: pointer;
-  transition: all 0.2s ease;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.3rem;
-  white-space: nowrap; /* يمنع كسر النص إلى سطور متعددة */
-  flex-shrink: 0; /* يمنع تصغير الزر */
-  order: -1; /* لجعل الزر يظهر قبل الصورة في الترتيب (للاتجاه RTL) */
-}
-
-.change-image-btn:hover {
-  background-color: #5a6268;
-  transform: translateY(-1px);
-}
-
-.change-image-btn i {
-  font-size: 0.7rem;
-}
-
-.img-preview {
-  width: 100px;
-  height: 100px;
-  object-fit: cover;
-  border-radius: 8px;
-  border: 1px solid #e2e8f0;
-  transition: var(--transition);
-  flex-shrink: 0;
-}
-
-.img-preview:hover {
-  transform: scale(1.8);
-  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-  z-index: 10;
-  position: relative;
-}
-
-.link-container {
-  display: flex;
-  align-items: center;
-  justify-content: flex-start; /* جعل الروابط تظهر على اليمين */
-  direction: rtl;
-}
+      padding: 5px;
+      position: relative;
+      direction: rtl;
+      text-align: right;
+    }
+    
+    .url-input {
+      width: 100%;
+      padding: 12px 15px;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      text-align: right;
+      direction: rtl;
+      transition: var(--transition);
+      background-color: white;
+    }
+    
+    .url-input:focus {
+      outline: none;
+      border-color: var(--primary-color);
+      box-shadow: 0 0 0 2px var(--primary-light);
+    }
+    
+    .img-cell {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 15px;
+      direction: rtl;
+      flex-wrap: wrap;
+    }
+    
+    .change-image-btn {
+      padding: 0.25rem 0.5rem;
+      font-size: 0.75rem;
+      border-radius: 0.25rem;
+      background-color: #6c757d;
+      color: white;
+      border: none;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      white-space: nowrap;
+      flex-shrink: 0;
+      order: -1;
+    }
+    
+    .change-image-btn:hover {
+      background-color: #5a6268;
+      transform: translateY(-1px);
+    }
+    
+    .change-image-btn i {
+      font-size: 0.7rem;
+    }
+    
+    .img-preview {
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 1px solid #e2e8f0;
+      transition: var(--transition);
+      flex-shrink: 0;
+    }
+    
+    .img-preview:hover {
+      transform: scale(1.8);
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      z-index: 10;
+      position: relative;
+    }
+    
+    .link-container {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      direction: rtl;
+    }
     
     .action-btn {
       padding: 8px;
@@ -367,7 +366,6 @@
       box-shadow: 0 0 0 2px var(--primary-light);
     }
     
-    /* تأثيرات للتفاعل */
     @keyframes fadeIn {
       from { opacity: 0; transform: translateY(10px); }
       to { opacity: 1; transform: translateY(0); }
@@ -377,7 +375,6 @@
       animation: fadeIn 0.5s ease-out;
     }
     
-    /* تحسينات للجوال */
     @media (max-width: 768px) {
       .container {
         padding: 15px;
@@ -425,7 +422,6 @@
       }
     }
     
-    /* تأثيرات عند الحفظ */
     @keyframes pulse {
       0% { transform: scale(1); }
       50% { transform: scale(1.05); }
@@ -437,93 +433,213 @@
     }
     
     .btn-orange {
-  background-color: #ffc400; /* برتقالي عادي */
-  color: white;
-  border: none;
-  padding: 13px 20px;
-  font-size: 16px;
-  border-radius: 25px;
-  cursor: pointer;
-  transition: background-color 0.7s ease;
-}
+      background-color: #ffc400;
+      color: white;
+      border: none;
+      padding: 13px 20px;
+      font-size: 16px;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: background-color 0.7s ease;
+    }
+    
+    .btn-orange:hover {
+      background-color: #e67600;
+    }
+    
+    @media (max-width: 768px) {
+      #productsTable th:nth-child(2),
+      #productsTable td:nth-child(2) {
+        width: 50% !important;
+        min-width: 100px;
+      }
+    
+      #productsTable th:nth-child(1),
+      #productsTable td:nth-child(1) {
+        width: 15% !important;
+      }
+    
+      #productsTable th:nth-child(4),
+      #productsTable td:nth-child(4) {
+        width: 20% !important;
+      }
+    }
+    
+    @media (max-width: 768px) {
+      #categoriesTable th:nth-child(1),
+      #categoriesTable td:nth-child(1) {
+        width: 40% !important;
+        min-width: 120px;
+        font-size: 1.4rem;
+        padding-right: 15px;
+      }
+    
+      #categoriesTable th:nth-child(2),
+      #categoriesTable td:nth-child(2) {
+        width: 20% !important;
+        max-width: 60px;
+      }
+      
+      #categoriesTable th:nth-child(3),
+      #categoriesTable td:nth-child(3) {
+        max-width: 10px;
+      }
+    }
+    
+    .btn-sm.btn-secondary {
+      padding: 0.25rem 0.5rem;
+      font-size: 0.75rem;
+      border-radius: 0.25rem;
+      background-color: #6c757d;
+      color: white;
+      border: none;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+    
+    .btn-sm.btn-secondary:hover {
+      background-color: #5a6268;
+      transform: translateY(-1px);
+    }
+    
+    .btn-sm.btn-secondary i {
+      font-size: 0.7rem;
+    }
+    
+    .btn-xs {
+      padding: 0.15rem 0.3rem;
+      font-size: 0.65rem;
+      border-radius: 0.2rem;
+    }
 
-.btn-orange:hover {
-  background-color: #e67600; /* أغمق قليلاً عند المرور */
-}
-
-@media (max-width: 768px) {
-  /* تكبير عمود "اسم المنتج" في جدول المنتجات */
-  #productsTable th:nth-child(2),
-  #productsTable td:nth-child(2) {
-    width: 50% !important;  /* زيادة العرض إلى 45% */
-    min-width: 100px;      /* أدنى عرض مضمون */
-  }
-
-  /* تقليص الأعمدة الأخرى لتعويض المساحة */
-  #productsTable th:nth-child(1),
-  #productsTable td:nth-child(1) {
-    width: 15% !important;  /* تقليل عرض عمود الفئة */
-  }
-
-  #productsTable th:nth-child(4),
-  #productsTable td:nth-child(4) {
-    width: 20% !important;  /* تقليل عرض عمود الصورة */
-  }
-}
-
-@media (max-width: 768px) {
-  /* تكبير عمود "اسم الفئة" فقط */
-  #categoriesTable th:nth-child(1),
-  #categoriesTable td:nth-child(1) {
-    width: 40% !important;
-    min-width: 120px;
-    font-size: 1.4rem;
-    padding-right: 15px;
-  }
-
-  /* تصغير عرض عمود الصورة */
-  #categoriesTable th:nth-child(2),
-  #categoriesTable td:nth-child(2) {
-    width: 20% !important;    /* تصغير العرض */
-    max-width: 60px;          /* تحديد أقصى عرض */
-  }
-  
-  #categoriesTable th:nth-child(3),
-  #categoriesTable td:nth-child(3) {
-    max-width: 10px;          /* تحديد أقصى عرض */
-  }
-}
-
-.btn-sm.btn-secondary {
-  padding: 0.25rem 0.5rem;
-  font-size: 0.75rem;
-  border-radius: 0.25rem;
-  background-color: #6c757d;
-  color: white;
-  border: none;
-  cursor: pointer;
-  transition: all 0.2s ease;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.3rem;
-}
-
-.btn-sm.btn-secondary:hover {
-  background-color: #5a6268;
-  transform: translateY(-1px);
-}
-
-.btn-sm.btn-secondary i {
-  font-size: 0.7rem;
-}
-
-.btn-xs {
-  padding: 0.15rem 0.3rem;
-  font-size: 0.65rem;
-  border-radius: 0.2rem;
-}
-
-
+    /* ===== تنسيقات ميزة الجملة الجديدة ===== */
+    .btn-purple {
+      background-color: #8b5cf6;
+      color: white;
+    }
+    .btn-purple:hover {
+      background-color: #7c3aed;
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(139, 92, 246, 0.3);
+    }
+    .modal-overlay {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.5);
+      display: none;
+      justify-content: center;
+      align-items: center;
+      z-index: 1000;
+      padding: 20px;
+    }
+    .modal-overlay.active { display: flex; }
+    .modal-box {
+      background: white;
+      border-radius: var(--border-radius);
+      padding: 25px;
+      width: 100%;
+      max-width: 750px;
+      max-height: 90vh;
+      overflow-y: auto;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+      animation: fadeIn 0.3s ease-out;
+    }
+    .modal-box h3 {
+      color: var(--primary-color);
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .modal-box label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 600;
+      color: var(--dark-color);
+    }
+    .modal-box select,
+    .modal-box input {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      margin-bottom: 15px;
+      transition: var(--transition);
+    }
+    .modal-box select:focus,
+    .modal-box input:focus {
+      outline: none;
+      border-color: var(--primary-color);
+      box-shadow: 0 0 0 2px var(--primary-light);
+    }
+    .bulk-rows { margin-bottom: 15px; }
+    .bulk-row {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1.3fr auto;
+      gap: 8px;
+      margin-bottom: 10px;
+      align-items: center;
+      padding: 8px;
+      background: #f8fafc;
+      border-radius: 8px;
+    }
+    .bulk-row input {
+      margin-bottom: 0;
+      padding: 8px 10px;
+      font-size: 0.9rem;
+    }
+    .bulk-row .remove-row-btn {
+      background: var(--danger-color);
+      color: white;
+      border: none;
+      width: 32px; height: 32px;
+      border-radius: 50%;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0;
+      flex-shrink: 0;
+    }
+    .bulk-row .remove-row-btn:hover { background: #dc2626; }
+    .modal-actions {
+      display: flex;
+      gap: 10px;
+      justify-content: flex-end;
+      margin-top: 20px;
+      flex-wrap: wrap;
+    }
+    .bulk-add-row-btn {
+      background: var(--primary-light);
+      color: var(--primary-color);
+      border: none;
+      padding: 10px 15px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 15px;
+    }
+    .bulk-add-row-btn:hover { background: #c7d2fe; }
+    @media (max-width: 768px) {
+      .bulk-row {
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+      }
+      .bulk-row .remove-row-btn {
+        grid-column: 1 / -1;
+        width: 100%;
+        border-radius: 8px;
+      }
+    }
   </style>
 </head>
 <body>
@@ -552,6 +668,11 @@
       <button class="btn-success" onclick="addNewItem()">
         <i class="fas fa-plus-circle"></i> إضافة جديد
       </button>
+
+      <!-- زر الإضافة بالجملة الجديد -->
+      <button class="btn-purple" id="bulkAddBtn" onclick="openBulkModal()">
+        <i class="fas fa-layer-group"></i> إضافة بالجملة
+      </button>
       
       <button class="btn-primary" onclick="saveData()">
         <i class="fas fa-save"></i> حفظ التعديلات
@@ -563,13 +684,12 @@
       <table>
         <thead>
           <tr>
-  <th style="width: 200px;">اسم الفئة</th>
-  <th style="width: 200px;">صورة الفئة</th>
-  <th style="width: 25px;">إجراءات</th>
-</tr>
+            <th style="width: 200px;">اسم الفئة</th>
+            <th style="width: 200px;">صورة الفئة</th>
+            <th style="width: 25px;">إجراءات</th>
+          </tr>
         </thead>
         <tbody id="categoriesBody">
-          <!-- سيتم ملؤه بالبيانات -->
         </tbody>
       </table>
     </div>
@@ -588,7 +708,6 @@
           </tr>
         </thead>
         <tbody id="productsBody">
-          <!-- سيتم ملؤه بالبيانات -->
         </tbody>
       </table>
     </div>
@@ -596,6 +715,28 @@
     <div class="output-container">
       <h3><i class="fas fa-code"></i> البيانات الحالية:</h3>
       <textarea id="outputText" readonly></textarea>
+    </div>
+  </div>
+
+  <!-- نافذة الإضافة بالجملة -->
+  <div class="modal-overlay" id="bulkModal">
+    <div class="modal-box">
+      <h3><i class="fas fa-layer-group"></i> إضافة منتجات بالجملة</h3>
+      <label>اختر الفئة:</label>
+      <select id="bulkCategorySelect"></select>
+      <label>المنتجات (اترك الحقول فارغة لتعبئتها لاحقاً من الجدول):</label>
+      <div class="bulk-rows" id="bulkRows"></div>
+      <button type="button" class="bulk-add-row-btn" onclick="addBulkRow()">
+        <i class="fas fa-plus"></i> إضافة صف آخر
+      </button>
+      <div class="modal-actions">
+        <button type="button" class="btn-danger" onclick="closeBulkModal()">
+          <i class="fas fa-times"></i> إلغاء
+        </button>
+        <button type="button" class="btn-success" onclick="confirmBulkAdd()">
+          <i class="fas fa-check"></i> إضافة الكل
+        </button>
+      </div>
     </div>
   </div>
 
@@ -685,7 +826,7 @@
       const token = getGitHubToken();
       const content = btoa(unescape(encodeURIComponent(document.getElementById('outputText').value)));
       const path = 'data.js';
-      const url = `https://api.github.com/repos/mohammad-shehadeh/soh/contents/${path}`;
+      const url = `https://api.github.com/repos/mohammad-shehadeh/otp/contents/${path}`;
 
       const shaRes = await fetch(url, {
         headers: { Authorization: `token ${token}` }
@@ -745,7 +886,6 @@
     }
   }
 
-  // دالة مساعدة للاختيار والرفع تضمن بقاء العنصر حتى انتهاء الonchange
   function pickImageAndGetUrl() {
     return new Promise((resolve, reject) => {
       const input = document.createElement('input');
@@ -774,18 +914,18 @@
     });
   }
 
-  // إضافة عنصر جديد (فئة أو منتج)
+  // إضافة عنصر جديد (فئة أو منتج) - الحقول فارغة افتراضياً
   async function addNewItem() {
     if (currentMode === 'categories') {
       try {
         const imageUrl = await pickImageAndGetUrl();
         currentData.categories.unshift({
-          name: 'فئة جديدة',
-          image: imageUrl
+          name: '',
+          image: imageUrl || 'https://via.placeholder.com/60'
         });
         renderTable();
         updateOutput();
-        alert('تمت إضافة الفئة بنجاح!');
+        alert('تمت إضافة الفئة بنجاح! يمكنك الآن كتابة الاسم.');
       } catch (err) {
         alert('فشل في إضافة الفئة: ' + err.message);
       }
@@ -798,14 +938,14 @@
         const imageUrl = await pickImageAndGetUrl();
         currentData.products.unshift({
           category: currentData.categories[0].name,
-          name: 'منتج جديد',
-          price: 0,
+          name: '',
+          price: null,
           discountedPrice: null,
-          image: imageUrl
+          image: imageUrl || 'https://via.placeholder.com/60'
         });
         renderTable();
         updateOutput();
-        alert('تمت إضافة المنتج بنجاح!');
+        alert('تمت إضافة المنتج بنجاح! يمكنك الآن تعبئة البيانات.');
       } catch (err) {
         alert('فشل في إضافة المنتج: ' + err.message);
       }
@@ -820,10 +960,9 @@
     currentData.categories.forEach((cat, index) => {
       const row = document.createElement('tr');
       
-      // اسم الفئة
       const nameCell = document.createElement('td');
       nameCell.contentEditable = true;
-      nameCell.textContent = cat.name;
+      nameCell.textContent = cat.name || '';
       nameCell.addEventListener('blur', () => {
         const oldName = currentData.categories[index].name;
         currentData.categories[index].name = nameCell.textContent.trim();
@@ -831,7 +970,6 @@
         updateOutput();
       });
       
-      // صورة الفئة
       const imgCell = document.createElement('td');
       const imgContainer = document.createElement('div');
       imgContainer.className = 'img-cell';
@@ -841,7 +979,6 @@
       imgPreview.src = cat.image || 'https://via.placeholder.com/60';
       imgPreview.onerror = () => imgPreview.src = 'https://via.placeholder.com/60';
       
-      // زر تغيير الصورة
       const changeImgBtn = document.createElement('button');
       changeImgBtn.type = 'button';
       changeImgBtn.className = 'btn-sm btn-secondary';
@@ -861,7 +998,6 @@
       imgContainer.append(imgPreview, changeImgBtn);
       imgCell.appendChild(imgContainer);
       
-      // زر الحذف
       const actionCell = document.createElement('td');
       const deleteBtn = document.createElement('button');
       deleteBtn.type = 'button';
@@ -883,7 +1019,6 @@
     currentData.products.forEach((prod, index) => {
       const row = document.createElement('tr');
       
-      // اختيار الفئة
       const catCell = document.createElement('td');
       const select = document.createElement('select');
       select.className = 'category-select';
@@ -900,36 +1035,42 @@
       };
       catCell.appendChild(select);
       
-      // اسم المنتج
       const nameCell = document.createElement('td');
       nameCell.contentEditable = true;
-      nameCell.textContent = prod.name;
+      nameCell.textContent = prod.name || '';
       nameCell.addEventListener('blur', () => {
         currentData.products[index].name = nameCell.textContent.trim();
         updateOutput();
       });
       
-      // السعر
       const priceCell = document.createElement('td');
       priceCell.contentEditable = true;
-      priceCell.textContent = prod.price;
+      priceCell.textContent = (prod.price === null || prod.price === undefined) ? '' : prod.price;
       priceCell.addEventListener('blur', () => {
-        const priceValue = parseFloat(priceCell.textContent);
-        currentData.products[index].price = isNaN(priceValue) ? 0 : priceValue;
+        const val = priceCell.textContent.trim();
+        if (val === '') {
+          currentData.products[index].price = null;
+        } else {
+          const p = parseFloat(val);
+          currentData.products[index].price = isNaN(p) ? null : p;
+        }
         updateOutput();
       });
       
-      // السعر قبل الخصم
       const discountedCell = document.createElement('td');
       discountedCell.contentEditable = true;
-      discountedCell.textContent = prod.discountedPrice || '';
+      discountedCell.textContent = (prod.discountedPrice === null || prod.discountedPrice === undefined) ? '' : prod.discountedPrice;
       discountedCell.addEventListener('blur', () => {
-        const discountedValue = parseFloat(discountedCell.textContent);
-        currentData.products[index].discountedPrice = isNaN(discountedValue) ? null : discountedValue;
+        const val = discountedCell.textContent.trim();
+        if (val === '') {
+          currentData.products[index].discountedPrice = null;
+        } else {
+          const d = parseFloat(val);
+          currentData.products[index].discountedPrice = isNaN(d) ? null : d;
+        }
         updateOutput();
       });
       
-      // صورة المنتج
       const imgCell = document.createElement('td');
       const imgContainer = document.createElement('div');
       imgContainer.className = 'img-cell';
@@ -939,7 +1080,6 @@
       imgPreview.src = prod.image || 'https://via.placeholder.com/60';
       imgPreview.onerror = () => imgPreview.src = 'https://via.placeholder.com/60';
       
-      // زر تغيير الصورة
       const changeImgBtn = document.createElement('button');
       changeImgBtn.type = 'button';
       changeImgBtn.className = 'btn-sm btn-secondary';
@@ -959,7 +1099,6 @@
       imgContainer.append(imgPreview, changeImgBtn);
       imgCell.appendChild(imgContainer);
       
-      // زر الحذف
       const actionCell = document.createElement('td');
       const deleteBtn = document.createElement('button');
       deleteBtn.type = 'button';
@@ -972,6 +1111,90 @@
       body.appendChild(row);
     });
   }
+
+  // ===== ميزة الإضافة بالجملة =====
+  let bulkRowCounter = 0;
+
+  function openBulkModal() {
+    if (currentData.categories.length === 0) {
+      alert('يجب إضافة فئة أولاً!');
+      return;
+    }
+    const select = document.getElementById('bulkCategorySelect');
+    select.innerHTML = '';
+    currentData.categories.forEach(cat => {
+      const opt = document.createElement('option');
+      opt.value = cat.name;
+      opt.textContent = cat.name || '(فئة بدون اسم)';
+      select.appendChild(opt);
+    });
+    document.getElementById('bulkRows').innerHTML = '';
+    bulkRowCounter = 0;
+    addBulkRow();
+    addBulkRow();
+    addBulkRow();
+    document.getElementById('bulkModal').classList.add('active');
+  }
+
+  function closeBulkModal() {
+    document.getElementById('bulkModal').classList.remove('active');
+  }
+
+  function addBulkRow() {
+    bulkRowCounter++;
+    const id = 'bulk_row_' + bulkRowCounter;
+    const row = document.createElement('div');
+    row.className = 'bulk-row';
+    row.id = id;
+    row.innerHTML = `
+      <input type="text" class="bulk-name" placeholder="اسم المنتج">
+      <input type="number" class="bulk-price" placeholder="السعر" step="0.01">
+      <input type="number" class="bulk-discount" placeholder="قبل الخصم" step="0.01">
+      <input type="text" class="bulk-image" placeholder="رابط الصورة (اختياري)">
+      <button type="button" class="remove-row-btn" onclick="document.getElementById('${id}').remove()">
+        <i class="fas fa-trash"></i>
+      </button>
+    `;
+    document.getElementById('bulkRows').appendChild(row);
+  }
+
+  function confirmBulkAdd() {
+    const category = document.getElementById('bulkCategorySelect').value;
+    const rows = document.querySelectorAll('#bulkRows .bulk-row');
+    if (rows.length === 0) {
+      alert('أضف صفاً واحداً على الأقل!');
+      return;
+    }
+    let addedCount = 0;
+    rows.forEach(row => {
+      const name = row.querySelector('.bulk-name').value.trim();
+      const price = parseFloat(row.querySelector('.bulk-price').value);
+      const discount = parseFloat(row.querySelector('.bulk-discount').value);
+      const image = row.querySelector('.bulk-image').value.trim();
+      if (!name && isNaN(price) && isNaN(discount) && !image) return;
+      currentData.products.unshift({
+        category: category,
+        name: name || '',
+        price: isNaN(price) ? null : price,
+        discountedPrice: isNaN(discount) ? null : discount,
+        image: image || 'https://via.placeholder.com/60'
+      });
+      addedCount++;
+    });
+    if (addedCount > 0) {
+      renderTable();
+      updateOutput();
+      closeBulkModal();
+      alert(`تمت إضافة ${addedCount} منتج بنجاح!`);
+    } else {
+      alert('لم يتم إدخال أي بيانات صالحة!');
+    }
+  }
+
+  // إغلاق النافذة عند الضغط على الخلفية
+  document.getElementById('bulkModal').addEventListener('click', function(e) {
+    if (e.target === this) closeBulkModal();
+  });
 
   // التحميل الأولي
   switchMode('categories');
