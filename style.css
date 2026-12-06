@@ -1,12 +1,12 @@
 /* ==========================================================================
-   VEN-DENS E-COMMERCE OFFICIAL THEME - FINAL VERSION
+   SUNSHINE TOOLS E-COMMERCE OFFICIAL THEME - FINAL VERSION
    ========================================================================== */
 
 /* ===== RESET & ROOT VARIABLES ===== */
 :root {
-  --primary: #C8102E;
-  --primary-dark: #8E0B20;
-  --primary-light: #E81A3E;
+  --primary: #225FA1;
+  --primary-dark: #174878;
+  --primary-light: #2E76C4;
   --accent: #FFC72C;
   --white: #FFFFFF;
   --off-white: #F9FAFB;
@@ -21,7 +21,7 @@
   --shadow-sm: 0 2px 5px rgba(0, 0, 0, 0.05);
   --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
   --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.12);
-  --shadow-red: 0 8px 20px rgba(200, 16, 46, 0.25);
+  --shadow-primary: 0 8px 20px rgba(34, 95, 161, 0.25);
   
   --radius-sm: 8px;
   --radius-md: 14px;
@@ -116,13 +116,13 @@ header.scrolled {
   font-weight: 700;
   font-family: 'Cairo', sans-serif;
   transition: var(--transition);
-  box-shadow: var(--shadow-red);
+  box-shadow: var(--shadow-primary);
 }
 
 .cart-button:hover {
   background: var(--primary-dark);
   transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(200, 16, 46, 0.4);
+  box-shadow: 0 6px 20px rgba(34, 95, 161, 0.4);
 }
 
 .cart-button i {
@@ -131,7 +131,7 @@ header.scrolled {
 
 .cart-badge {
   background: var(--white);
-color: var(--primary);
+  color: var(--primary);
   border-radius: var(--radius-full);
   padding: 0.15rem 0.6rem;
   font-size: 0.85rem;
@@ -374,7 +374,7 @@ color: var(--primary);
 .product-card:hover {
   transform: translateY(-6px);
   box-shadow: var(--shadow-lg);
-  border-color: rgba(200, 16, 46, 0.2);
+  border-color: rgba(34, 95, 161, 0.2);
 }
 
 .discount-label {
@@ -526,7 +526,7 @@ color: var(--primary);
   transition: var(--transition);
   position: relative;
   overflow: hidden;
-  box-shadow: var(--shadow-red);
+  box-shadow: var(--shadow-primary);
   animation: pulseButton 2s infinite;
 }
 
@@ -551,13 +551,13 @@ color: var(--primary);
 .details-btn:hover {
   background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
   transform: translateY(-3px);
-  box-shadow: 0 10px 25px rgba(200, 16, 46, 0.4);
+  box-shadow: 0 10px 25px rgba(34, 95, 161, 0.4);
   animation: none;
 }
 
 .details-btn:active {
   transform: translateY(-1px);
-  box-shadow: 0 5px 15px rgba(200, 16, 46, 0.3);
+  box-shadow: 0 5px 15px rgba(34, 95, 161, 0.3);
 }
 
 .details-btn i {
@@ -576,10 +576,10 @@ color: var(--primary);
 
 @keyframes pulseButton {
   0%, 100% {
-    box-shadow: 0 8px 20px rgba(200, 16, 46, 0.25);
+    box-shadow: 0 8px 20px rgba(34, 95, 161, 0.25);
   }
   50% {
-    box-shadow: 0 8px 30px rgba(200, 16, 46, 0.45);
+    box-shadow: 0 8px 30px rgba(34, 95, 161, 0.45);
   }
 }
 
@@ -588,8 +588,8 @@ color: var(--primary);
     background: var(--white);
   }
   50% {
-    background: #FFF3F5;
-    box-shadow: 0 0 20px rgba(200, 16, 46, 0.2);
+    background: #EAF2FB;
+    box-shadow: 0 0 20px rgba(34, 95, 161, 0.2);
   }
 }
 
@@ -900,7 +900,7 @@ color: var(--primary);
 
 .remove-item:hover {
   color: var(--primary);
-  background: #FEE2E2;
+  background: #DCE9F7;
   transform: scale(1.1);
 }
 
