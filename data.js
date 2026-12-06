@@ -19,6 +19,41 @@ const categories = [
 
 const products = [
   {
+    "category": "Liquid tools",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589463/uwvj0pmknvjggn731buf.jpg"
+  },
+  {
+    "category": "Liquid tools",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589463/kiird2tna8x3dotc4zip.jpg"
+  },
+  {
+    "category": "Liquid tools",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589462/sjiafg1cu2okzwxqm4vb.jpg"
+  },
+  {
+    "category": "Liquid tools",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589462/ye9vqlh1dwyd0jgaa4qa.jpg"
+  },
+  {
+    "category": "Liquid tools",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589461/wmhdnqgec6oi2khe4xgn.jpg"
+  },
+  {
     "category": "Microscope",
     "name": "",
     "price": null,
