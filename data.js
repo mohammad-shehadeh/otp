@@ -19,7 +19,7 @@ const categories = [
 
 const products = [
   {
-    "category": "Hard tools",
+    "category": "Microscope",
     "name": "",
     "price": null,
     "discountedPrice": null,
