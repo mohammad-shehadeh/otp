@@ -542,7 +542,7 @@
       border-radius: var(--border-radius);
       padding: 25px;
       width: 100%;
-      max-width: 750px;
+      max-width: 600px;
       max-height: 90vh;
       overflow-y: auto;
       box-shadow: 0 10px 40px rgba(0,0,0,0.2);
@@ -561,8 +561,7 @@
       font-weight: 600;
       color: var(--dark-color);
     }
-    .modal-box select,
-    .modal-box input {
+    .modal-box select {
       width: 100%;
       padding: 10px 12px;
       border: 1px solid #e2e8f0;
@@ -572,42 +571,11 @@
       margin-bottom: 15px;
       transition: var(--transition);
     }
-    .modal-box select:focus,
-    .modal-box input:focus {
+    .modal-box select:focus {
       outline: none;
       border-color: var(--primary-color);
       box-shadow: 0 0 0 2px var(--primary-light);
     }
-    .bulk-rows { margin-bottom: 15px; }
-    .bulk-row {
-      display: grid;
-      grid-template-columns: 2fr 1fr 1fr 1.3fr auto;
-      gap: 8px;
-      margin-bottom: 10px;
-      align-items: center;
-      padding: 8px;
-      background: #f8fafc;
-      border-radius: 8px;
-    }
-    .bulk-row input {
-      margin-bottom: 0;
-      padding: 8px 10px;
-      font-size: 0.9rem;
-    }
-    .bulk-row .remove-row-btn {
-      background: var(--danger-color);
-      color: white;
-      border: none;
-      width: 32px; height: 32px;
-      border-radius: 50%;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 0;
-      flex-shrink: 0;
-    }
-    .bulk-row .remove-row-btn:hover { background: #dc2626; }
     .modal-actions {
       display: flex;
       gap: 10px;
@@ -615,30 +583,58 @@
       margin-top: 20px;
       flex-wrap: wrap;
     }
-    .bulk-add-row-btn {
-      background: var(--primary-light);
-      color: var(--primary-color);
-      border: none;
-      padding: 10px 15px;
+    /* شبكة معاينة الصور المختارة */
+    .bulk-preview-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
+      gap: 10px;
+      margin: 15px 0;
+      padding: 15px;
+      background: #f8fafc;
       border-radius: 8px;
-      cursor: pointer;
-      font-weight: 600;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      margin-bottom: 15px;
+      max-height: 300px;
+      overflow-y: auto;
     }
-    .bulk-add-row-btn:hover { background: #c7d2fe; }
-    @media (max-width: 768px) {
-      .bulk-row {
-        grid-template-columns: 1fr 1fr;
-        gap: 8px;
-      }
-      .bulk-row .remove-row-btn {
-        grid-column: 1 / -1;
-        width: 100%;
-        border-radius: 8px;
-      }
+    .bulk-preview-item {
+      position: relative;
+      aspect-ratio: 1;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid #e2e8f0;
+      background: white;
+    }
+    .bulk-preview-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .bulk-preview-item .remove-preview {
+      position: absolute;
+      top: 4px; left: 4px;
+      background: rgba(239, 68, 68, 0.9);
+      color: white;
+      border: none;
+      width: 22px; height: 22px;
+      border-radius: 50%;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.7rem;
+      padding: 0;
+    }
+    .bulk-preview-item .remove-preview:hover {
+      background: #dc2626;
+    }
+    .bulk-status {
+      text-align: center;
+      padding: 10px;
+      color: var(--gray-color);
+      font-size: 0.9rem;
+    }
+    .bulk-status.uploading {
+      color: var(--primary-color);
+      font-weight: 600;
     }
   </style>
 </head>
@@ -669,8 +665,8 @@
         <i class="fas fa-plus-circle"></i> إضافة جديد
       </button>
 
-      <!-- زر الإضافة بالجملة الجديد -->
-      <button class="btn-purple" id="bulkAddBtn" onclick="openBulkModal()">
+      <!-- زر الإضافة بالجملة - يظهر فقط في وضع المنتجات -->
+      <button class="btn-purple" id="bulkAddBtn" onclick="openBulkModal()" style="display: none;">
         <i class="fas fa-layer-group"></i> إضافة بالجملة
       </button>
       
@@ -718,22 +714,19 @@
     </div>
   </div>
 
-  <!-- نافذة الإضافة بالجملة -->
+  <!-- نافذة اختيار الفئة بعد رفع الصور -->
   <div class="modal-overlay" id="bulkModal">
     <div class="modal-box">
       <h3><i class="fas fa-layer-group"></i> إضافة منتجات بالجملة</h3>
-      <label>اختر الفئة:</label>
+      <div class="bulk-status" id="bulkStatus">جارٍ رفع الصور...</div>
+      <div class="bulk-preview-grid" id="bulkPreviewGrid"></div>
+      <label>اختر الفئة التي تريد إضافة الصور إليها:</label>
       <select id="bulkCategorySelect"></select>
-      <label>المنتجات (اترك الحقول فارغة لتعبئتها لاحقاً من الجدول):</label>
-      <div class="bulk-rows" id="bulkRows"></div>
-      <button type="button" class="bulk-add-row-btn" onclick="addBulkRow()">
-        <i class="fas fa-plus"></i> إضافة صف آخر
-      </button>
       <div class="modal-actions">
         <button type="button" class="btn-danger" onclick="closeBulkModal()">
           <i class="fas fa-times"></i> إلغاء
         </button>
-        <button type="button" class="btn-success" onclick="confirmBulkAdd()">
+        <button type="button" class="btn-success" id="bulkConfirmBtn" onclick="confirmBulkAdd()" disabled>
           <i class="fas fa-check"></i> إضافة الكل
         </button>
       </div>
@@ -776,6 +769,12 @@
       mode === 'categories' ? 'block' : 'none';
     document.getElementById('productsTable').style.display =
       mode === 'products' ? 'block' : 'none';
+
+    // إظهار/إخفاء زر الإضافة بالجملة حسب الوضع
+    const bulkBtn = document.getElementById('bulkAddBtn');
+    if (bulkBtn) {
+      bulkBtn.style.display = (mode === 'products') ? 'inline-flex' : 'none';
+    }
     
     renderTable();
     updateOutput();
@@ -1112,14 +1111,91 @@
     });
   }
 
-  // ===== ميزة الإضافة بالجملة =====
-  let bulkRowCounter = 0;
+  // ===== ميزة الإضافة بالجملة الجديدة =====
+  // الخطوات: اختيار عدة صور من المعرض → رفعها → اختيار الفئة → إضافة الكل
+  
+  let bulkUploadedUrls = []; // روابط الصور المرفوعة مؤقتاً
 
   function openBulkModal() {
     if (currentData.categories.length === 0) {
       alert('يجب إضافة فئة أولاً!');
       return;
     }
+
+    // إعادة تعيين الحالة
+    bulkUploadedUrls = [];
+    document.getElementById('bulkPreviewGrid').innerHTML = '';
+    document.getElementById('bulkStatus').textContent = 'جارٍ رفع الصور...';
+    document.getElementById('bulkStatus').className = 'bulk-status uploading';
+    document.getElementById('bulkConfirmBtn').disabled = true;
+
+    // فتح المعرض لاختيار عدة صور
+    const input = document.createElement('input');
+    input.type = 'file';
+    input.accept = 'image/*';
+    input.multiple = true; // اختيار عدة صور
+    input.style.display = 'none';
+
+    input.onchange = async (e) => {
+      const files = Array.from(e.target.files || []);
+      document.body.removeChild(input);
+
+      if (files.length === 0) {
+        // لم يتم اختيار أي صورة
+        return;
+      }
+
+      // إظهار النافذة أولاً
+      const modal = document.getElementById('bulkModal');
+      modal.classList.add('active');
+
+      const statusEl = document.getElementById('bulkStatus');
+      const gridEl = document.getElementById('bulkPreviewGrid');
+      const confirmBtn = document.getElementById('bulkConfirmBtn');
+
+      // رفع الصور واحدة تلو الأخرى
+      let successCount = 0;
+      for (let i = 0; i < files.length; i++) {
+        statusEl.textContent = `جارٍ رفع الصورة ${i + 1} من ${files.length}...`;
+        try {
+          const url = await uploadImage(files[i]);
+          if (url) {
+            bulkUploadedUrls.push(url);
+            successCount++;
+
+            // إضافة معاينة
+            const previewItem = document.createElement('div');
+            previewItem.className = 'bulk-preview-item';
+            const imgIdx = bulkUploadedUrls.length - 1;
+            previewItem.innerHTML = `
+              <img src="${url}" alt="preview">
+              <button type="button" class="remove-preview" onclick="removeBulkPreview(${imgIdx}, this)">
+                <i class="fas fa-times"></i>
+              </button>
+            `;
+            gridEl.appendChild(previewItem);
+          }
+        } catch (err) {
+          console.error('فشل رفع صورة:', err);
+        }
+      }
+
+      // تحديث الحالة
+      if (successCount > 0) {
+        statusEl.textContent = `تم رفع ${successCount} صورة بنجاح. اختر الفئة ثم اضغط إضافة الكل.`;
+        statusEl.className = 'bulk-status';
+        confirmBtn.disabled = false;
+      } else {
+        statusEl.textContent = 'فشل رفع الصور. حاول مرة أخرى.';
+        statusEl.className = 'bulk-status';
+        confirmBtn.disabled = true;
+      }
+    };
+
+    document.body.appendChild(input);
+    input.click();
+
+    // ملء قائمة الفئات
     const select = document.getElementById('bulkCategorySelect');
     select.innerHTML = '';
     currentData.categories.forEach(cat => {
@@ -1128,67 +1204,65 @@
       opt.textContent = cat.name || '(فئة بدون اسم)';
       select.appendChild(opt);
     });
-    document.getElementById('bulkRows').innerHTML = '';
-    bulkRowCounter = 0;
-    addBulkRow();
-    addBulkRow();
-    addBulkRow();
-    document.getElementById('bulkModal').classList.add('active');
+  }
+
+  // إزالة معاينة صورة من القائمة قبل التأكيد
+  function removeBulkPreview(urlIndex, btnEl) {
+    // حذف من المصفوفة
+    bulkUploadedUrls.splice(urlIndex, 1);
+    // حذف العنصر من الـ DOM
+    const item = btnEl.closest('.bulk-preview-item');
+    if (item) item.remove();
+
+    // إعادة ربط الفهارس للأزرار المتبقية
+    const grid = document.getElementById('bulkPreviewGrid');
+    const items = grid.querySelectorAll('.bulk-preview-item');
+    items.forEach((el, idx) => {
+      const rmBtn = el.querySelector('.remove-preview');
+      if (rmBtn) {
+        rmBtn.setAttribute('onclick', `removeBulkPreview(${idx}, this)`);
+      }
+    });
+
+    // تحديث الحالة
+    const statusEl = document.getElementById('bulkStatus');
+    const confirmBtn = document.getElementById('bulkConfirmBtn');
+    if (bulkUploadedUrls.length === 0) {
+      statusEl.textContent = 'لا توجد صور. أغلق النافذة وحاول مجدداً.';
+      confirmBtn.disabled = true;
+    } else {
+      statusEl.textContent = `تم رفع ${bulkUploadedUrls.length} صورة. اختر الفئة ثم اضغط إضافة الكل.`;
+    }
   }
 
   function closeBulkModal() {
     document.getElementById('bulkModal').classList.remove('active');
-  }
-
-  function addBulkRow() {
-    bulkRowCounter++;
-    const id = 'bulk_row_' + bulkRowCounter;
-    const row = document.createElement('div');
-    row.className = 'bulk-row';
-    row.id = id;
-    row.innerHTML = `
-      <input type="text" class="bulk-name" placeholder="اسم المنتج">
-      <input type="number" class="bulk-price" placeholder="السعر" step="0.01">
-      <input type="number" class="bulk-discount" placeholder="قبل الخصم" step="0.01">
-      <input type="text" class="bulk-image" placeholder="رابط الصورة (اختياري)">
-      <button type="button" class="remove-row-btn" onclick="document.getElementById('${id}').remove()">
-        <i class="fas fa-trash"></i>
-      </button>
-    `;
-    document.getElementById('bulkRows').appendChild(row);
+    bulkUploadedUrls = [];
   }
 
   function confirmBulkAdd() {
-    const category = document.getElementById('bulkCategorySelect').value;
-    const rows = document.querySelectorAll('#bulkRows .bulk-row');
-    if (rows.length === 0) {
-      alert('أضف صفاً واحداً على الأقل!');
+    if (bulkUploadedUrls.length === 0) {
+      alert('لا توجد صور مضافة!');
       return;
     }
-    let addedCount = 0;
-    rows.forEach(row => {
-      const name = row.querySelector('.bulk-name').value.trim();
-      const price = parseFloat(row.querySelector('.bulk-price').value);
-      const discount = parseFloat(row.querySelector('.bulk-discount').value);
-      const image = row.querySelector('.bulk-image').value.trim();
-      if (!name && isNaN(price) && isNaN(discount) && !image) return;
+    const category = document.getElementById('bulkCategorySelect').value;
+
+    // إضافة كل صورة كمنتج بالاسم والسعر الفارغين
+    bulkUploadedUrls.forEach(url => {
       currentData.products.unshift({
         category: category,
-        name: name || '',
-        price: isNaN(price) ? null : price,
-        discountedPrice: isNaN(discount) ? null : discount,
-        image: image || 'https://via.placeholder.com/60'
+        name: '',
+        price: null,
+        discountedPrice: null,
+        image: url
       });
-      addedCount++;
     });
-    if (addedCount > 0) {
-      renderTable();
-      updateOutput();
-      closeBulkModal();
-      alert(`تمت إضافة ${addedCount} منتج بنجاح!`);
-    } else {
-      alert('لم يتم إدخال أي بيانات صالحة!');
-    }
+
+    const count = bulkUploadedUrls.length;
+    renderTable();
+    updateOutput();
+    closeBulkModal();
+    alert(`تمت إضافة ${count} منتج بنجاح! يمكنك الآن تعبئة الأسماء والأسعار يدوياً.`);
   }
 
   // إغلاق النافذة عند الضغط على الخلفية
