@@ -478,7 +478,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
-    // إرسال الطلب عبر واتساب
+    // إرسال الطلب عبر واتساب// إرسال الطلب عبر واتساب
     elements.sendOrderBtn.addEventListener('click', () => {
         if (cart.length === 0) {
             UI.showToast('السلة فارغة');
@@ -489,11 +489,21 @@ document.addEventListener('DOMContentLoaded', () => {
         const date = now.toLocaleDateString('ar-EG');
         const time = now.toLocaleTimeString('ar-EG', { hour: '2-digit', minute: '2-digit' });
 
+        // الحصول على رابط الصورة الكامل (absolute URL)
+        const getFullImageUrl = (imagePath) => {
+            try {
+                return new URL(imagePath, window.location.href).href;
+            } catch (e) {
+                return imagePath;
+            }
+        };
+
         const itemsList = cart.map((item, index) => 
             `🔹 *${index + 1}. ${item.name}*\n` +
             `   - الكمية: ${item.quantity}\n` +
             `   - السعر: ₪${item.price.toFixed(2)}\n` +
-            `   - الإجمالي: ₪${(item.price * item.quantity).toFixed(2)}`
+            `   - الإجمالي: ₪${(item.price * item.quantity).toFixed(2)}\n` +
+            `   - 🖼️ الصورة: ${getFullImageUrl(item.image)}`
         ).join('\n\n');
 
         const totalAmount = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
@@ -514,8 +524,8 @@ document.addEventListener('DOMContentLoaded', () => {
             `*ملاحظات:* _________________`
         );
 
-        window.open(`https://wa.me/972597258885?text=${message}`, '_blank');
-    });  
+        window.open(`https://wa.me/972566888825?text=${message}`, '_blank');
+    });
 
     // أحداث اللمس للسلايدر
     const slider = document.querySelector('.slideshow-container');
