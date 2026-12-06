@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>  ven-dins  </title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root {
+      --primary-color: #4361ee;
+      --primary-light: #e0e7ff;
+      --secondary-color: #3f37c9;
+      --success-color: #10b981;
+      --success-light: #d1fae5;
+      --danger-color: #ef4444;
+      --danger-light: #fee2e2;
+      --warning-color: #f59e0b;
+      --light-color: #f8f9fa;
+      --dark-color: #1e293b;
+      --gray-color: #64748b;
+      --border-radius: 12px;
+      --box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+      --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    
+    body {
+      font-family: 'Tajawal', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f8fafc;
+      color: var(--dark-color);
+      line-height: 1.6;
+      padding: 0;
+      direction: rtl;
+    }
+    
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 30px;
+    }
+    
+    .header {
+      text-align: center;
+      margin-bottom: 40px;
+      padding: 30px;
+      background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+      color: white;
+      border-radius: var(--border-radius);
+      box-shadow: var(--box-shadow);
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .header::before {
+      content: "";
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0) 70%);
+      transform: rotate(30deg);
+    }
+    
+    .header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+      position: relative;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    
+    .header p {
+      opacity: 0.9;
+      font-size: 1.1rem;
+      position: relative;
+    }
+    
+    .header i {
+      margin-left: 15px;
+      font-size: 1.8rem;
+      vertical-align: middle;
+    }
+    
+    .controls {
+      background-color: white;
+      padding: 25px;
+      border-radius: var(--border-radius);
+      box-shadow: var(--box-shadow);
+      margin-bottom: 30px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      align-items: center;
+      border: 1px solid rgba(0,0,0,0.05);
+    }
+    
+    .mode-switch {
+      display: flex;
+      gap: 15px;
+      margin-bottom: 0;
+      background: var(--primary-light);
+      padding: 8px;
+      border-radius: 50px;
+    }
+    
+    .mode-btn {
+      padding: 12px 25px;
+      border-radius: 50px;
+      border: none;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: transparent;
+      color: var(--primary-color);
+    }
+    
+    .mode-btn:hover {
+      background: rgba(255,255,255,0.7);
+    }
+    
+    .active-mode {
+      background-color: white !important;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      color: var(--primary-color);
+    }
+    
+    button {
+      border: none;
+      border-radius: 50px;
+      padding: 12px 25px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: inherit;
+      font-size: 0.95rem;
+    }
+    
+    .btn-primary {
+      background-color: var(--primary-color);
+      color: white;
+    }
+    
+    .btn-primary:hover {
+      background-color: var(--secondary-color);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(67, 97, 238, 0.3);
+    }
+    
+    .btn-success {
+      background-color: var(--success-color);
+      color: white;
+    }
+    
+    .btn-success:hover {
+      background-color: #0d9e6f;
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+    }
+    
+    .btn-danger {
+      background-color: var(--danger-color);
+      color: white;
+    }
+    
+    .btn-danger:hover {
+      background-color: #dc2626;
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(239, 68, 68, 0.3);
+    }
+    
+    .table-container {
+      background-color: white;
+      border-radius: var(--border-radius);
+      box-shadow: var(--box-shadow);
+      overflow-x: auto;
+      margin-bottom: 30px;
+      border: 1px solid rgba(0,0,0,0.05);
+    }
+    
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 600px;
+    }
+    
+    th, td {
+      padding: 15px;
+      text-align: center;
+      border-bottom: 1px solid #f1f5f9;
+    }
+    
+    th {
+      background-color: var(--primary-color);
+      color: white;
+      font-weight: 450;
+      position: sticky;
+      top: 0;
+      font-size: 0.95rem;
+    }
+    
+    tr:nth-child(even) {
+      background-color: #f8fafc;
+    }
+    
+    tr:hover {
+      background-color: #f1f5f9;
+    }
+    
+    /* التعديلات الجديدة لحقول إدخال الروابط */
+    .url-input-cell {
+  padding: 5px;
+  position: relative;
+  direction: rtl;            /* الاتجاه العام للمحتوى من اليمين */
+  text-align: right;         /* محاذاة النص داخل العنصر */
+}
+
+.url-input {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  text-align: right;         /* محاذاة النص لليمين */
+  direction: rtl;            /* اتجاه الكتابة من اليمين لليسار */
+  transition: var(--transition);
+  background-color: white;
+}
+
+.url-input:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 2px var(--primary-light);
+}
+
+.img-cell {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 15px;
+  direction: rtl;
+  flex-wrap: wrap; /* يسمح بعناصر جديدة في نفس السطر */
+}
+
+.change-image-btn {
+  padding: 0.25rem 0.5rem;
+  font-size: 0.75rem;
+  border-radius: 0.25rem;
+  background-color: #6c757d;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  white-space: nowrap; /* يمنع كسر النص إلى سطور متعددة */
+  flex-shrink: 0; /* يمنع تصغير الزر */
+  order: -1; /* لجعل الزر يظهر قبل الصورة في الترتيب (للاتجاه RTL) */
+}
+
+.change-image-btn:hover {
+  background-color: #5a6268;
+  transform: translateY(-1px);
+}
+
+.change-image-btn i {
+  font-size: 0.7rem;
+}
+
+.img-preview {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  transition: var(--transition);
+  flex-shrink: 0;
+}
+
+.img-preview:hover {
+  transform: scale(1.8);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  z-index: 10;
+  position: relative;
+}
+
+.link-container {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start; /* جعل الروابط تظهر على اليمين */
+  direction: rtl;
+}
+    
+    .action-btn {
+      padding: 8px;
+      border-radius: 50%;
+      width: 36px;
+      height: 36px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: var(--transition);
+      background: transparent;
+      border: none;
+      color: var(--gray-color);
+      font-size: 1rem;
+    }
+    
+    .action-btn:hover {
+      background-color: #f1f5f9;
+      color: var(--primary-color);
+      transform: rotate(15deg);
+    }
+    
+    .action-btn.delete:hover {
+      color: var(--danger-color);
+      background-color: var(--danger-light);
+    }
+    
+    .output-container {
+      background-color: white;
+      border-radius: var(--border-radius);
+      box-shadow: var(--box-shadow);
+      padding: 25px;
+      border: 1px solid rgba(0,0,0,0.05);
+    }
+    
+    .output-container h3 {
+      margin-bottom: 20px;
+      color: var(--primary-color);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 1.3rem;
+    }
+    
+    textarea {
+      width: 100%;
+      height: 200px;
+      padding: 18px;
+      border-radius: var(--border-radius);
+      border: 1px solid #e2e8f0;
+      font-family: 'Courier New', Courier, monospace;
+      font-size: 0.9rem;
+      resize: vertical;
+      direction: ltr;
+      transition: var(--transition);
+      line-height: 1.7;
+    }
+    
+    textarea:focus {
+      outline: none;
+      border-color: var(--primary-color);
+      box-shadow: 0 0 0 2px var(--primary-light);
+    }
+    
+    /* تأثيرات للتفاعل */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    
+    .table-container, .output-container {
+      animation: fadeIn 0.5s ease-out;
+    }
+    
+    /* تحسينات للجوال */
+    @media (max-width: 768px) {
+      .container {
+        padding: 15px;
+      }
+      
+      .header {
+        padding: 20px;
+        margin-bottom: 25px;
+      }
+      
+      .header h1 {
+        font-size: 1.8rem;
+      }
+      
+      .controls {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+        padding: 20px;
+      }
+      
+      .mode-switch {
+        width: 100%;
+        justify-content: center;
+      }
+      
+      button {
+        width: 100%;
+        justify-content: center;
+      }
+      
+      th, td {
+        padding: 12px 10px;
+        font-size: 0.9rem;
+      }
+      
+      .img-cell {
+        flex-direction: column-reverse;
+        align-items: flex-end;
+        gap: 10px;
+      }
+      
+      .url-input {
+        width: 100%;
+      }
+    }
+    
+    /* تأثيرات عند الحفظ */
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+      100% { transform: scale(1); }
+    }
+    
+    .saved-effect {
+      animation: pulse 0.5s ease;
+    }
+    
+    .btn-orange {
+  background-color: #ffc400; /* برتقالي عادي */
+  color: white;
+  border: none;
+  padding: 13px 20px;
+  font-size: 16px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background-color 0.7s ease;
+}
+
+.btn-orange:hover {
+  background-color: #e67600; /* أغمق قليلاً عند المرور */
+}
+
+@media (max-width: 768px) {
+  /* تكبير عمود "اسم المنتج" في جدول المنتجات */
+  #productsTable th:nth-child(2),
+  #productsTable td:nth-child(2) {
+    width: 50% !important;  /* زيادة العرض إلى 45% */
+    min-width: 100px;      /* أدنى عرض مضمون */
+  }
+
+  /* تقليص الأعمدة الأخرى لتعويض المساحة */
+  #productsTable th:nth-child(1),
+  #productsTable td:nth-child(1) {
+    width: 15% !important;  /* تقليل عرض عمود الفئة */
+  }
+
+  #productsTable th:nth-child(4),
+  #productsTable td:nth-child(4) {
+    width: 20% !important;  /* تقليل عرض عمود الصورة */
+  }
+}
+
+@media (max-width: 768px) {
+  /* تكبير عمود "اسم الفئة" فقط */
+  #categoriesTable th:nth-child(1),
+  #categoriesTable td:nth-child(1) {
+    width: 40% !important;
+    min-width: 120px;
+    font-size: 1.4rem;
+    padding-right: 15px;
+  }
+
+  /* تصغير عرض عمود الصورة */
+  #categoriesTable th:nth-child(2),
+  #categoriesTable td:nth-child(2) {
+    width: 20% !important;    /* تصغير العرض */
+    max-width: 60px;          /* تحديد أقصى عرض */
+  }
+  
+  #categoriesTable th:nth-child(3),
+  #categoriesTable td:nth-child(3) {
+    max-width: 10px;          /* تحديد أقصى عرض */
+  }
+}
+
+.btn-sm.btn-secondary {
+  padding: 0.25rem 0.5rem;
+  font-size: 0.75rem;
+  border-radius: 0.25rem;
+  background-color: #6c757d;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.btn-sm.btn-secondary:hover {
+  background-color: #5a6268;
+  transform: translateY(-1px);
+}
+
+.btn-sm.btn-secondary i {
+  font-size: 0.7rem;
+}
+
+.btn-xs {
+  padding: 0.15rem 0.3rem;
+  font-size: 0.65rem;
+  border-radius: 0.2rem;
+}
+
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1><i class="fas fa-lightbulb"></i> ven-dens  </h1>
+      <p>نظام إدارة الفئات والمنتجات <br> 
+        هذا النظام خاص للمسؤول محمد شحادة فقط 🚫
+      </p>
+    </div>
+
+    <div class="controls">
+      <div class="mode-switch">
+        <button class="mode-btn active-mode" onclick="switchMode('categories')">
+          <i class="fas fa-list"></i> الفئات
+        </button>
+        <button class="mode-btn" onclick="switchMode('products')">
+          <i class="fas fa-cube"></i> المنتجات
+        </button>
+      </div>
+
+      <button class="btn-orange" onclick="window.location.href='https://postimages.org'">
+        <i class="fas fa-link"></i> Postimages
+      </button>
+
+      <button class="btn-success" onclick="addNewItem()">
+        <i class="fas fa-plus-circle"></i> إضافة جديد
+      </button>
+      
+      <button class="btn-primary" onclick="saveData()">
+        <i class="fas fa-save"></i> حفظ التعديلات
+      </button>
+    </div>
+
+    <!-- جدول الفئات -->
+    <div class="table-container" id="categoriesTable">
+      <table>
+        <thead>
+          <tr>
+  <th style="width: 200px;">اسم الفئة</th>
+  <th style="width: 200px;">صورة الفئة</th>
+  <th style="width: 25px;">إجراءات</th>
+</tr>
+        </thead>
+        <tbody id="categoriesBody">
+          <!-- سيتم ملؤه بالبيانات -->
+        </tbody>
+      </table>
+    </div>
+
+    <!-- جدول المنتجات -->
+    <div class="table-container" id="productsTable" style="display: none;">
+      <table>
+        <thead>
+          <tr>
+            <th width="20%">الفئة</th>
+            <th width="20%">اسم المنتج</th>
+            <th width="15%">السعر</th>
+            <th width="15%">قبل الخصم</th>
+            <th width="20%">صورة المنتج</th>
+            <th width="10%">إجراءات</th>
+          </tr>
+        </thead>
+        <tbody id="productsBody">
+          <!-- سيتم ملؤه بالبيانات -->
+        </tbody>
+      </table>
+    </div>
+
+    <div class="output-container">
+      <h3><i class="fas fa-code"></i> البيانات الحالية:</h3>
+      <textarea id="outputText" readonly></textarea>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="config.js"></script>
+  
+<script>
+  // تحقق من حالة المصادقة
+  if (localStorage.getItem('isAuthenticated') !== 'true') {
+    window.location.href = 'password.html';
+  }
+  
+  // دالة لدمج أجزاء التوكن
+  function getGitHubToken() {
+    if (typeof TOKEN_PART1 !== 'undefined' && typeof TOKEN_PART2 !== 'undefined') {
+      return TOKEN_PART1 + TOKEN_PART2;
+    }
+    throw new Error("لم يتم العثور على أجزاء التوكن في ملف config.js");
+  }
+
+  const currentData = {
+    categories: [...categories],
+    products: [...products]
+  };
+
+  let currentMode = 'categories';
+  
+  function switchMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('.mode-btn').forEach(btn => 
+      btn.classList.remove('active-mode')
+    );
+    document.querySelectorAll(`[onclick="switchMode('${mode}')"]`)
+      .forEach(btn => btn.classList.add('active-mode'));
+    
+    document.getElementById('categoriesTable').style.display =
+      mode === 'categories' ? 'block' : 'none';
+    document.getElementById('productsTable').style.display =
+      mode === 'products' ? 'block' : 'none';
+    
+    renderTable();
+    updateOutput();
+  }
+
+  function renderTable() {
+    if (currentMode === 'categories') {
+      renderCategories();
+    } else {
+      renderProducts();
+    }
+  }
+
+  function deleteCategory(index) {
+    if (confirm('هل أنت متأكد من حذف الفئة؟ سيتم حذف جميع المنتجات المرتبطة بها أيضاً')) {
+      const catName = currentData.categories[index].name;
+      currentData.categories.splice(index, 1);
+      currentData.products = currentData.products.filter(p => p.category !== catName);
+      renderTable();
+      updateOutput();
+    }
+  }
+
+  function deleteProduct(index) {
+    if (confirm('هل أنت متأكد من حذف المنتج؟')) {
+      currentData.products.splice(index, 1);
+      renderTable();
+      updateOutput();
+    }
+  }
+
+  function updateProductsCategories(oldName, newName) {
+    currentData.products.forEach(prod => {
+      if (prod.category === oldName) prod.category = newName;
+    });
+  }
+
+  function updateOutput() {
+    const dataString =
+      `const categories = ${JSON.stringify(currentData.categories, null, 2)};\n\n` +
+      `const products = ${JSON.stringify(currentData.products, null, 2)};\n\n` +
+      `window.categories = categories;\nwindow.products = products;`;
+    document.getElementById('outputText').value = dataString;
+  }
+
+  async function saveData() {
+    try {
+      const token = getGitHubToken();
+      const content = btoa(unescape(encodeURIComponent(document.getElementById('outputText').value)));
+      const path = 'data.js';
+      const url = `https://api.github.com/repos/mohammad-shehadeh/soh/contents/${path}`;
+
+      const shaRes = await fetch(url, {
+        headers: { Authorization: `token ${token}` }
+      });
+      if (!shaRes.ok) throw new Error("فشل في جلب بيانات الملف من GitHub");
+      const { sha } = await shaRes.json();
+
+      const saveRes = await fetch(url, {
+        method: "PUT",
+        headers: {
+          "Authorization": `token ${token}`,
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify({
+          message: "تحديث البيانات من المحرر",
+          content: content,
+          sha: sha
+        })
+      });
+      if (!saveRes.ok) throw new Error("فشل في حفظ التغييرات على GitHub");
+
+      const data = await saveRes.json();
+      if (data.content) {
+        alert("تم الحفظ بنجاح!");
+      } else {
+        console.error(data);
+        alert("حدث خطأ غير متوقع أثناء الحفظ.");
+      }
+    } catch (err) {
+      console.error(err);
+      alert(`خطأ: ${err.message}`);
+    }
+  }
+
+  async function uploadImage(file) {
+    const cloudName = 'dmyrt4caj';
+    const uploadPreset = 'Mohammad';
+    
+    const formData = new FormData();
+    formData.append('file', file);
+    formData.append('upload_preset', uploadPreset);
+    
+    try {
+      const response = await fetch(
+        `https://api.cloudinary.com/v1_1/${cloudName}/image/upload`, {
+          method: 'POST',
+          body: formData
+        }
+      );
+      if (!response.ok) throw new Error('فشل في رفع الصورة');
+      const data = await response.json();
+      return data.secure_url;
+    } catch (error) {
+      console.error('Error uploading image:', error);
+      alert('حدث خطأ أثناء رفع الصورة: ' + error.message);
+      return null;
+    }
+  }
+
+  // دالة مساعدة للاختيار والرفع تضمن بقاء العنصر حتى انتهاء الonchange
+  function pickImageAndGetUrl() {
+    return new Promise((resolve, reject) => {
+      const input = document.createElement('input');
+      input.type = 'file';
+      input.accept = 'image/*';
+      input.style.display = 'none';
+
+      input.onchange = async (e) => {
+        const file = e.target.files[0];
+        if (!file) {
+          document.body.removeChild(input);
+          return reject(new Error('لم يتم اختيار ملف'));
+        }
+        try {
+          const url = await uploadImage(file);
+          document.body.removeChild(input);
+          resolve(url);
+        } catch (err) {
+          document.body.removeChild(input);
+          reject(err);
+        }
+      };
+
+      document.body.appendChild(input);
+      input.click();
+    });
+  }
+
+  // إضافة عنصر جديد (فئة أو منتج)
+  async function addNewItem() {
+    if (currentMode === 'categories') {
+      try {
+        const imageUrl = await pickImageAndGetUrl();
+        currentData.categories.unshift({
+          name: 'فئة جديدة',
+          image: imageUrl
+        });
+        renderTable();
+        updateOutput();
+        alert('تمت إضافة الفئة بنجاح!');
+      } catch (err) {
+        alert('فشل في إضافة الفئة: ' + err.message);
+      }
+    } else {
+      if (currentData.categories.length === 0) {
+        alert('يجب إضافة فئة أولاً!');
+        return;
+      }
+      try {
+        const imageUrl = await pickImageAndGetUrl();
+        currentData.products.unshift({
+          category: currentData.categories[0].name,
+          name: 'منتج جديد',
+          price: 0,
+          discountedPrice: null,
+          image: imageUrl
+        });
+        renderTable();
+        updateOutput();
+        alert('تمت إضافة المنتج بنجاح!');
+      } catch (err) {
+        alert('فشل في إضافة المنتج: ' + err.message);
+      }
+    }
+  }
+
+  // عرض جدول الفئات
+  function renderCategories() {
+    const body = document.getElementById('categoriesBody');
+    body.innerHTML = '';
+    
+    currentData.categories.forEach((cat, index) => {
+      const row = document.createElement('tr');
+      
+      // اسم الفئة
+      const nameCell = document.createElement('td');
+      nameCell.contentEditable = true;
+      nameCell.textContent = cat.name;
+      nameCell.addEventListener('blur', () => {
+        const oldName = currentData.categories[index].name;
+        currentData.categories[index].name = nameCell.textContent.trim();
+        updateProductsCategories(oldName, nameCell.textContent.trim());
+        updateOutput();
+      });
+      
+      // صورة الفئة
+      const imgCell = document.createElement('td');
+      const imgContainer = document.createElement('div');
+      imgContainer.className = 'img-cell';
+      
+      const imgPreview = document.createElement('img');
+      imgPreview.className = 'img-preview';
+      imgPreview.src = cat.image || 'https://via.placeholder.com/60';
+      imgPreview.onerror = () => imgPreview.src = 'https://via.placeholder.com/60';
+      
+      // زر تغيير الصورة
+      const changeImgBtn = document.createElement('button');
+      changeImgBtn.type = 'button';
+      changeImgBtn.className = 'btn-sm btn-secondary';
+      changeImgBtn.innerHTML = '<i class="fas fa-camera"></i> تغيير الصورة';
+      changeImgBtn.onclick = async () => {
+        try {
+          const newUrl = await pickImageAndGetUrl();
+          currentData.categories[index].image = newUrl;
+          imgPreview.src = newUrl;
+          updateOutput();
+          alert('تم تغيير صورة الفئة بنجاح!');
+        } catch (err) {
+          alert('فشل في تغيير صورة الفئة: ' + err.message);
+        }
+      };
+      
+      imgContainer.append(imgPreview, changeImgBtn);
+      imgCell.appendChild(imgContainer);
+      
+      // زر الحذف
+      const actionCell = document.createElement('td');
+      const deleteBtn = document.createElement('button');
+      deleteBtn.type = 'button';
+      deleteBtn.className = 'action-btn delete';
+      deleteBtn.innerHTML = '<i class="fas fa-trash"></i>';
+      deleteBtn.onclick = () => deleteCategory(index);
+      actionCell.appendChild(deleteBtn);
+      
+      row.append(nameCell, imgCell, actionCell);
+      body.appendChild(row);
+    });
+  }
+
+  // عرض جدول المنتجات
+  function renderProducts() {
+    const body = document.getElementById('productsBody');
+    body.innerHTML = '';
+    
+    currentData.products.forEach((prod, index) => {
+      const row = document.createElement('tr');
+      
+      // اختيار الفئة
+      const catCell = document.createElement('td');
+      const select = document.createElement('select');
+      select.className = 'category-select';
+      currentData.categories.forEach(cat => {
+        const option = document.createElement('option');
+        option.value = cat.name;
+        option.textContent = cat.name;
+        if (cat.name === prod.category) option.selected = true;
+        select.appendChild(option);
+      });
+      select.onchange = () => {
+        currentData.products[index].category = select.value;
+        updateOutput();
+      };
+      catCell.appendChild(select);
+      
+      // اسم المنتج
+      const nameCell = document.createElement('td');
+      nameCell.contentEditable = true;
+      nameCell.textContent = prod.name;
+      nameCell.addEventListener('blur', () => {
+        currentData.products[index].name = nameCell.textContent.trim();
+        updateOutput();
+      });
+      
+      // السعر
+      const priceCell = document.createElement('td');
+      priceCell.contentEditable = true;
+      priceCell.textContent = prod.price;
+      priceCell.addEventListener('blur', () => {
+        const priceValue = parseFloat(priceCell.textContent);
+        currentData.products[index].price = isNaN(priceValue) ? 0 : priceValue;
+        updateOutput();
+      });
+      
+      // السعر قبل الخصم
+      const discountedCell = document.createElement('td');
+      discountedCell.contentEditable = true;
+      discountedCell.textContent = prod.discountedPrice || '';
+      discountedCell.addEventListener('blur', () => {
+        const discountedValue = parseFloat(discountedCell.textContent);
+        currentData.products[index].discountedPrice = isNaN(discountedValue) ? null : discountedValue;
+        updateOutput();
+      });
+      
+      // صورة المنتج
+      const imgCell = document.createElement('td');
+      const imgContainer = document.createElement('div');
+      imgContainer.className = 'img-cell';
+      
+      const imgPreview = document.createElement('img');
+      imgPreview.className = 'img-preview';
+      imgPreview.src = prod.image || 'https://via.placeholder.com/60';
+      imgPreview.onerror = () => imgPreview.src = 'https://via.placeholder.com/60';
+      
+      // زر تغيير الصورة
+      const changeImgBtn = document.createElement('button');
+      changeImgBtn.type = 'button';
+      changeImgBtn.className = 'btn-sm btn-secondary';
+      changeImgBtn.innerHTML = '<i class="fas fa-camera"></i> تغيير الصورة';
+      changeImgBtn.onclick = async () => {
+        try {
+          const newUrl = await pickImageAndGetUrl();
+          currentData.products[index].image = newUrl;
+          imgPreview.src = newUrl;
+          updateOutput();
+          alert('تم تغيير صورة المنتج بنجاح!');
+        } catch (err) {
+          alert('فشل في تغيير صورة المنتج: ' + err.message);
+        }
+      };
+      
+      imgContainer.append(imgPreview, changeImgBtn);
+      imgCell.appendChild(imgContainer);
+      
+      // زر الحذف
+      const actionCell = document.createElement('td');
+      const deleteBtn = document.createElement('button');
+      deleteBtn.type = 'button';
+      deleteBtn.className = 'action-btn delete';
+      deleteBtn.innerHTML = '<i class="fas fa-trash"></i>';
+      deleteBtn.onclick = () => deleteProduct(index);
+      actionCell.appendChild(deleteBtn);
+      
+      row.append(catCell, nameCell, priceCell, discountedCell, imgCell, actionCell);
+      body.appendChild(row);
+    });
+  }
+
+  // التحميل الأولي
+  switchMode('categories');
+</script>
+</body>
+</html>
