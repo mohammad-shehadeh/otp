@@ -19,6 +19,13 @@ const categories = [
 
 const products = [
   {
+    "category": "Microscope",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589527/n0nvzxkfwf2dkjgxcynz.jpg"
+  },
+  {
     "category": "Liquid tools",
     "name": "",
     "price": null,
