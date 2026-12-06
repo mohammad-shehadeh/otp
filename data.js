@@ -23,6 +23,426 @@ const products = [
     "name": "",
     "price": null,
     "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589377/fpndyqvidpowqsq5epro.jpg"
+  },
+  {
+    "category": "Microscope",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589376/wvapx1sp0d1zvn1lrcfd.jpg"
+  },
+  {
+    "category": "Microscope",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589376/crzhzinoq3ntg6clfien.jpg"
+  },
+  {
+    "category": "machine",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589265/bieniqikgitzzqa35urf.jpg"
+  },
+  {
+    "category": "machine",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589265/lyghuoszlauoxomoqam7.jpg"
+  },
+  {
+    "category": "machine",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589264/dznbpyawbgjs2qzpbvd3.jpg"
+  },
+  {
+    "category": "machine",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589264/woytcetqdsxmvvc7tec0.jpg"
+  },
+  {
+    "category": "machine",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589263/jkfsiwnsypz4uolqck17.jpg"
+  },
+  {
+    "category": "machine",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589262/iknuvepykoikvarffrdg.jpg"
+  },
+  {
+    "category": "machine",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589262/jpldq6unfjepn4pf1wvf.jpg"
+  },
+  {
+    "category": "machine",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589261/spa3uhxwzywfirfd8w1p.jpg"
+  },
+  {
+    "category": "machine",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589260/diubrsllixe4freuqfqz.jpg"
+  },
+  {
+    "category": "machine",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589260/roomyxapshzmcurhidkt.jpg"
+  },
+  {
+    "category": "machine",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589259/ehadxvakqn5fal9jis6y.jpg"
+  },
+  {
+    "category": "machine",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589259/glkvuj3nufm4wufqgujd.jpg"
+  },
+  {
+    "category": "machine",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589258/zc5ayg5k952csecaku9h.jpg"
+  },
+  {
+    "category": "machine",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589258/xw6a9pslzzn2czi4ulul.jpg"
+  },
+  {
+    "category": "machine",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589257/azigm7lscsv6hk5w2tkb.jpg"
+  },
+  {
+    "category": "machine",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589257/u4ghxghp4fmtka2esdh5.jpg"
+  },
+  {
+    "category": "machine",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589256/agiyshthoj4rgbgmeo8t.jpg"
+  },
+  {
+    "category": "machine",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589255/uyvbwaeyqoewhwyttyce.jpg"
+  },
+  {
+    "category": "Hard tools",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589098/iwqiu1yoaj7tb3l35hl6.jpg"
+  },
+  {
+    "category": "Hard tools",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589098/bsxuvbvocmdgb1hthwcz.jpg"
+  },
+  {
+    "category": "Hard tools",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589097/ffltrga4elknbvnjeuiw.jpg"
+  },
+  {
+    "category": "Hard tools",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589097/zvkftftnaq7i8xe7tv1d.jpg"
+  },
+  {
+    "category": "Hard tools",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589096/q9uk2dbihsqw5cd6xn7v.jpg"
+  },
+  {
+    "category": "Hard tools",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589095/zjb9swfs4aejcze9885s.jpg"
+  },
+  {
+    "category": "Hard tools",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589094/db4fedxjc8obf4k3qc69.jpg"
+  },
+  {
+    "category": "Hard tools",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589093/nlasaud4vlp6t09dgsdp.jpg"
+  },
+  {
+    "category": "Hard tools",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589093/sugg0buwuw1uvcrrqkxm.jpg"
+  },
+  {
+    "category": "Hard tools",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589092/actmfum6sunwuannt4ye.jpg"
+  },
+  {
+    "category": "Hard tools",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589091/utfley35omjk0fcoovuz.jpg"
+  },
+  {
+    "category": "Hard tools",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589091/xqlmjq7znzcfdqkybyu4.jpg"
+  },
+  {
+    "category": "Hard tools",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589090/pqmihdoswdblabrg9oiw.jpg"
+  },
+  {
+    "category": "Hard tools",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589090/xkhskzdbccirnjja1vwh.jpg"
+  },
+  {
+    "category": "Hard tools",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589088/norw2vz1ulpjkrwxbn9z.jpg"
+  },
+  {
+    "category": "Hard tools",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589087/lwjdmnrnzvrfwtweojsj.jpg"
+  },
+  {
+    "category": "Hard tools",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589087/xoqmt4hdgemieqnwvimr.jpg"
+  },
+  {
+    "category": "Hard tools",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589086/c0iytkuvydixvcxw6tvv.jpg"
+  },
+  {
+    "category": "Hard tools",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589086/q9rcxzv7slfxatvrdv2p.jpg"
+  },
+  {
+    "category": "Hard tools",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589085/lrkqh47hocls1yz3mpns.jpg"
+  },
+  {
+    "category": "Hard tools",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589085/dweewu52vvpr3vlnuvf9.jpg"
+  },
+  {
+    "category": "Hard tools",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589084/dxfmsnyfj0caruvj884w.jpg"
+  },
+  {
+    "category": "Hard tools",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589084/exjilifvx4hpbytenpy2.jpg"
+  },
+  {
+    "category": "Hard tools",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589083/vtre7tl92blpiikuggwp.jpg"
+  },
+  {
+    "category": "Hard tools",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589083/cxb5rto4etxeepwsrvue.jpg"
+  },
+  {
+    "category": "Hard tools",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589082/ygox3qjnyltlueqtxwy1.jpg"
+  },
+  {
+    "category": "machine",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589082/vtpmd1pe7u2vovgtbefa.jpg"
+  },
+  {
+    "category": "Hard tools",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589081/i1hjmg4zpjlnmwf3zsym.jpg"
+  },
+  {
+    "category": "machine",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589080/zch2btcfwcbrsfbstrql.jpg"
+  },
+  {
+    "category": "machine",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589080/zzh6g8sbejlnswqjknbp.jpg"
+  },
+  {
+    "category": "Hard tools",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589079/kz8dctdd6knrtpmynybn.jpg"
+  },
+  {
+    "category": "Hard tools",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589078/gcg3pprtu31ig272j8u1.jpg"
+  },
+  {
+    "category": "machine",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589078/xlqdg5lpodyrhvbshb0h.jpg"
+  },
+  {
+    "category": "Hard tools",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589077/wmfpeqspzvkv3tyoltok.jpg"
+  },
+  {
+    "category": "Hard tools",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589077/jbl8samssnnlrawwkzau.jpg"
+  },
+  {
+    "category": "machine",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589076/npcjnneq40hpufuirifk.jpg"
+  },
+  {
+    "category": "machine",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589076/uns9un5cnsmtspnrwz1d.jpg"
+  },
+  {
+    "category": "Hard tools",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589075/jzjnudvraixbxzifnuci.jpg"
+  },
+  {
+    "category": "Hard tools",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589075/dxv2ixkl9x6b279uptxk.jpg"
+  },
+  {
+    "category": "Microscope",
+    "name": "",
+    "price": null,
+    "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583980/bxmh9ls8howgta9kmri9.jpg"
   },
   {
