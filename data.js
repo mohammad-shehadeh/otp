@@ -161,7 +161,7 @@ const products = [
   {
     "category": "machine",
     "name": "مفك كهربائي E1",
-    "price": null,
+    "price": 80,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589259/glkvuj3nufm4wufqgujd.jpg"
   },
@@ -169,55 +169,55 @@ const products = [
     "category": "machine",
     "name": "AIR hot AI",
     "price": null,
-    "discountedPrice": null,
+    "discountedPrice": 1200,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589258/zc5ayg5k952csecaku9h.jpg"
   },
   {
     "category": "machine",
     "name": "ساعة فحص متعددة DT-101N",
-    "price": null,
+    "price": 110,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589258/xw6a9pslzzn2czi4ulul.jpg"
   },
   {
     "category": "machine",
     "name": "ساعق بطارية متعدد",
-    "price": null,
+    "price": 60,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589257/azigm7lscsv6hk5w2tkb.jpg"
   },
   {
     "category": "machine",
     "name": "افحص اعطال XA5",
-    "price": null,
+    "price": 15,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589257/u4ghxghp4fmtka2esdh5.jpg"
   },
   {
     "category": "machine",
-    "name": "سلك power supply 905K",
-    "price": null,
+    "name": "سلك power supply 905SE",
+    "price": 40,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589256/agiyshthoj4rgbgmeo8t.jpg"
   },
   {
     "category": "machine",
     "name": "لحام شرار RL-936W",
-    "price": null,
+    "price": 160,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589255/uyvbwaeyqoewhwyttyce.jpg"
   },
   {
     "category": "Hard tools",
     "name": "فتاحة RL-050",
-    "price": null,
+    "price": 5,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589098/bsxuvbvocmdgb1hthwcz.jpg"
   },
   {
     "category": "Hard tools",
     "name": "فتاحة TK1",
-    "price": null,
+    "price": 15,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589097/ffltrga4elknbvnjeuiw.jpg"
   },
@@ -225,55 +225,55 @@ const products = [
     "category": "Hard tools",
     "name": "قاعدة لحام قواعد",
     "price": null,
-    "discountedPrice": null,
+    "discountedPrice": 10,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589097/zvkftftnaq7i8xe7tv1d.jpg"
   },
   {
     "category": "Hard tools",
     "name": "فتاحة TDI",
-    "price": null,
+    "price": 5,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589096/q9uk2dbihsqw5cd6xn7v.jpg"
   },
   {
     "category": "Hard tools",
     "name": "قنينة كحول TB2",
-    "price": null,
+    "price": 6,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589095/zjb9swfs4aejcze9885s.jpg"
   },
   {
     "category": "Hard tools",
     "name": "رأس كاوي كويك S1",
-    "price": null,
+    "price": 45,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589094/db4fedxjc8obf4k3qc69.jpg"
   },
   {
     "category": "Hard tools",
     "name": "رأس كاوي كويك S2",
-    "price": null,
+    "price": 45,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589093/nlasaud4vlp6t09dgsdp.jpg"
   },
   {
     "category": "Hard tools",
     "name": "رأس كاوي كويك S3",
-    "price": null,
+    "price": 45,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589093/sugg0buwuw1uvcrrqkxm.jpg"
   },
   {
     "category": "Hard tools",
     "name": "رأس كاوي كويك S4",
-    "price": null,
+    "price": 45,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589092/actmfum6sunwuannt4ye.jpg"
   },
   {
     "category": "Hard tools",
     "name": "رأس كاوي كويك S5",
-    "price": null,
+    "price": 45,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589091/utfley35omjk0fcoovuz.jpg"
   },
@@ -281,20 +281,20 @@ const products = [
     "category": "Hard tools",
     "name": "",
     "price": null,
-    "discountedPrice": null,
+    "discountedPrice": 70,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589091/xqlmjq7znzcfdqkybyu4.jpg"
   },
   {
     "category": "Hard tools",
     "name": "دبل فيس 3mm 5 قطع",
-    "price": null,
+    "price": 15,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589090/pqmihdoswdblabrg9oiw.jpg"
   },
   {
     "category": "Hard tools",
     "name": "علبة SS-001A",
-    "price": null,
+    "price": 8,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589090/xkhskzdbccirnjja1vwh.jpg"
   },
@@ -302,69 +302,69 @@ const products = [
     "category": "Hard tools",
     "name": "مكبس RL-601",
     "price": null,
-    "discountedPrice": null,
+    "discountedPrice": 60,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589088/norw2vz1ulpjkrwxbn9z.jpg"
   },
   {
     "category": "Hard tools",
     "name": "شبلونة بوردين X-17",
-    "price": null,
+    "price": 230,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589087/lwjdmnrnzvrfwtweojsj.jpg"
   },
   {
     "category": "Hard tools",
     "name": "ستاند تثبيت شاشاة",
-    "price": null,
+    "price": 25,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589087/xoqmt4hdgemieqnwvimr.jpg"
   },
   {
     "category": "Hard tools",
     "name": "عصارة لاصق شاشات",
-    "price": null,
+    "price": 8,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589086/c0iytkuvydixvcxw6tvv.jpg"
   },
   {
     "category": "Hard tools",
-    "name": "شفرة S1",
-    "price": null,
+    "name": "بكيت شفرة S1",
+    "price": 5,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589086/q9rcxzv7slfxatvrdv2p.jpg"
   },
   {
     "category": "Hard tools",
-    "name": "شفرة S2",
-    "price": null,
+    "name": "بكيت شفرة S2",
+    "price": 5,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589085/lrkqh47hocls1yz3mpns.jpg"
   },
   {
     "category": "Hard tools",
-    "name": "شفرة S3",
+    "name": "بكيت شفرة S3",
     "price": null,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589085/dweewu52vvpr3vlnuvf9.jpg"
   },
   {
     "category": "Hard tools",
-    "name": "شفرة S4",
-    "price": null,
+    "name": "بكيت شفرة S4",
+    "price": 5,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589084/dxfmsnyfj0caruvj884w.jpg"
   },
   {
     "category": "Hard tools",
-    "name": "شفرة S5",
-    "price": null,
+    "name": "بكيت شفرة S5",
+    "price": 5,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589084/exjilifvx4hpbytenpy2.jpg"
   },
   {
     "category": "Hard tools",
     "name": "راس حفر للبراغي",
-    "price": null,
+    "price": 15,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589083/vtre7tl92blpiikuggwp.jpg"
   },
@@ -372,62 +372,62 @@ const products = [
     "category": "Hard tools",
     "name": "",
     "price": null,
-    "discountedPrice": null,
+    "discountedPrice": 10,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589083/cxb5rto4etxeepwsrvue.jpg"
   },
   {
     "category": "Hard tools",
     "name": "سلكون ريلايف 5 حبات",
-    "price": null,
-    "discountedPrice": 4,
+    "price": 4,
+    "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589082/ygox3qjnyltlueqtxwy1.jpg"
   },
   {
     "category": "machine",
     "name": "مفك كهربائي SD-18E",
-    "price": null,
+    "price": 140,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1797410767/cwcapqofit7gsle3ukdd.jpg"
   },
   {
     "category": "Hard tools",
     "name": "علبة كحول RL-055",
-    "price": null,
+    "price": 15,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589081/i1hjmg4zpjlnmwf3zsym.jpg"
   },
   {
     "category": "Hard tools",
-    "name": "",
-    "price": null,
+    "name": "ملصقات حماية كاميرة",
+    "price": 15,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589079/kz8dctdd6knrtpmynybn.jpg"
   },
   {
     "category": "Hard tools",
-    "name": "",
-    "price": null,
+    "name": "ستاند فك شاشات 3in1",
+    "price": 110,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589078/gcg3pprtu31ig272j8u1.jpg"
   },
   {
     "category": "machine",
-    "name": "",
-    "price": null,
+    "name": "جهاز اختبار",
+    "price": 15,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589078/xlqdg5lpodyrhvbshb0h.jpg"
   },
   {
     "category": "Hard tools",
     "name": "",
-    "price": null,
+    "price": 20,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589077/wmfpeqspzvkv3tyoltok.jpg"
   },
   {
     "category": "Hard tools",
     "name": "",
-    "price": null,
+    "price": 250,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589077/jbl8samssnnlrawwkzau.jpg"
   },
