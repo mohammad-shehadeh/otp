@@ -427,28 +427,28 @@ const products = [
   {
     "category": "machine",
     "name": "جهاز اختبار آمبير",
-    "price": null,
+    "price": 25,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589076/npcjnneq40hpufuirifk.jpg"
   },
   {
     "category": "machine",
     "name": "مثقاب متعدد الاستعمالات",
-    "price": null,
+    "price": 60,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589076/uns9un5cnsmtspnrwz1d.jpg"
   },
   {
     "category": "Hard tools",
     "name": "تنظيف كاوي 599C",
-    "price": null,
+    "price": 20,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589075/jzjnudvraixbxzifnuci.jpg"
   },
   {
     "category": "Hard tools",
     "name": "كفوف يدين حراري",
-    "price": null,
+    "price": 15,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589075/dxv2ixkl9x6b279uptxk.jpg"
   },
@@ -463,48 +463,48 @@ const products = [
     "category": "machine",
     "name": "كاوي H3",
     "price": null,
-    "discountedPrice": null,
+    "discountedPrice": 400,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583963/lrfydfryvshrfeoc5719.jpg"
   },
   {
     "category": "machine",
     "name": "كاوي S3",
     "price": null,
-    "discountedPrice": null,
+    "discountedPrice": 250,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583962/shl3f77akmvnuftqd85d.webp"
   },
   {
     "category": "Liquid tools",
     "name": "بخاخ 530",
-    "price": null,
+    "price": 20,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583916/kbfh5zx5ukccxzpty8bm.png"
   },
   {
     "category": "Liquid tools",
     "name": "مادة تنظف كاوي 461A",
-    "price": null,
+    "price": 15,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583915/mroipwisvrwlwahvy0lu.jpg"
   },
   {
     "category": "Liquid tools",
     "name": "فلكس RL-223",
-    "price": null,
+    "price": 30,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583914/rkrou6pknkkxfrpd1eqz.jpg"
   },
   {
     "category": "Liquid tools",
     "name": "فلكس RL-421",
-    "price": null,
+    "price": 12,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583914/l40ilsc8w6ihpdsyfwes.jpg"
   },
   {
     "category": "Liquid tools",
     "name": "فلكس RL-428",
-    "price": null,
+    "price": 35,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583913/lrzl6vlagd0w5trdvkoc.jpg"
   },
@@ -512,48 +512,48 @@ const products = [
     "category": "Liquid tools",
     "name": "سوبر جلوا 20 غرام",
     "price": null,
-    "discountedPrice": null,
+    "discountedPrice": 5,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583913/sweqjosbgfmlj4tgpju8.jpg"
   },
   {
     "category": "Liquid tools",
     "name": "فلكس RLWH11",
-    "price": null,
+    "price": 15,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583912/kdcjiqivpnrnfnnoufm4.jpg"
   },
   {
     "category": "Hard tools",
     "name": "اختبار مغناطيسي",
-    "price": null,
+    "price": 18,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583819/liuzww31hvwxncn7x3ug.jpg"
   },
   {
     "category": "Hard tools",
     "name": "ستاند 24 قسم SS-001B",
-    "price": null,
+    "price": 25,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583818/vgizw0d04xwhtc6nkfmo.jpg"
   },
   {
     "category": "Hard tools",
     "name": "انارة مجهر RL-033M",
-    "price": null,
+    "price": 40,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583818/kzn5bgbandgu6jgibyor.jpg"
   },
   {
     "category": "Hard tools",
     "name": "مكبس تكسير زجاج",
-    "price": null,
+    "price": 18,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583817/kgweizulwwsyyay9lds9.jpg"
   },
   {
     "category": "Hard tools",
     "name": "مفكات ip 17",
-    "price": null,
+    "price": 15,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583817/tjoc6i1cn1bhhb5pxfxc.jpg"
   },
@@ -566,22 +566,15 @@ const products = [
   },
   {
     "category": "Hard tools",
-    "name": "",
-    "price": null,
-    "discountedPrice": null,
-    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583814/jtcyi8vevs8o9cfyfcdb.jpg"
-  },
-  {
-    "category": "Hard tools",
-    "name": "",
+    "name": "فراشي SS-046 3in1",
     "price": null,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583814/xcs2a74arhpxjzusnlmp.jpg"
   },
   {
     "category": "Hard tools",
-    "name": "",
-    "price": null,
+    "name": "شفرات 5 قطع",
+    "price": 3,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583813/pucia4uicwl7ntsnqib9.jpg"
   },
@@ -608,8 +601,8 @@ const products = [
   },
   {
     "category": "Hard tools",
-    "name": "",
-    "price": null,
+    "name": "TX3",
+    "price": 15,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583811/bnhbvq6tn5ime3g1y6gi.jpg"
   },
@@ -632,19 +625,12 @@ const products = [
     "name": "",
     "price": null,
     "discountedPrice": null,
-    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583810/rbohvf5r7cklus4qi6yl.jpg"
-  },
-  {
-    "category": "Hard tools",
-    "name": "",
-    "price": null,
-    "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583809/gmlsk17aexjlvqrwdqun.jpg"
   },
   {
     "category": "Hard tools",
-    "name": "",
-    "price": null,
+    "name": "مفكات ip 17",
+    "price": 15,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583808/dbauxauwxhpdjk9oubk4.jpg"
   },
@@ -678,8 +664,8 @@ const products = [
   },
   {
     "category": "Hard tools",
-    "name": "",
-    "price": null,
+    "name": "فراشي SS-022B",
+    "price": 7,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583806/jd9p2kfo4z1frrqokylc.jpg"
   },
@@ -755,8 +741,8 @@ const products = [
   },
   {
     "category": "Hard tools",
-    "name": "",
-    "price": null,
+    "name": "جهاز فحص XA3 pro",
+    "price": 60,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583797/cenypzpdc3avxr1dafiz.jpg"
   },
@@ -776,8 +762,8 @@ const products = [
   },
   {
     "category": "Hard tools",
-    "name": "",
-    "price": null,
+    "name": "ملزمة RL-601Q",
+    "price": 60,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583795/wleothp90cyy9ndksz3c.jpg"
   },
@@ -790,42 +776,42 @@ const products = [
   },
   {
     "category": "Hard tools",
-    "name": "",
-    "price": null,
+    "name": "مفكات RL-728A",
+    "price": 60,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583794/tgo0t8v0jdjwn6c8bfnk.jpg"
   },
   {
     "category": "Hard tools",
-    "name": "",
+    "name": "ستاند مفكات RL001H",
     "price": null,
-    "discountedPrice": null,
+    "discountedPrice": 40,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583793/mgxpn6l8cy1ksbuxk2pd.jpg"
   },
   {
     "category": "Hard tools",
-    "name": "",
-    "price": null,
+    "name": "مكبس تكسير زجاج",
+    "price": 18,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583793/kz8c6bodlk5ahp4iaxiw.jpg"
   },
   {
     "category": "Hard tools",
-    "name": "",
-    "price": null,
+    "name": "زجاج لحام ic",
+    "price": 10,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583791/y5co6mqvqp32wmzowcfv.jpg"
   },
   {
     "category": "Hard tools",
-    "name": "",
-    "price": null,
+    "name": "ملقط ST-20",
+    "price": 20,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583791/idvx9bf4blqql75yt60c.jpg"
   },
   {
     "category": "Hard tools",
-    "name": "",
+    "name": "سلك توصيل رقيق SS-007D",
     "price": null,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583789/lqpmfsidemdz5amephct.jpg"
@@ -846,29 +832,15 @@ const products = [
   },
   {
     "category": "Hard tools",
-    "name": "",
-    "price": null,
+    "name": "جلدة صيانة 82 سم",
+    "price": 65,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583787/ujl4an2bgki26qwbbivw.jpg"
   },
   {
     "category": "Hard tools",
-    "name": "",
-    "price": null,
-    "discountedPrice": null,
-    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583786/wvyhe66pgh42ubylkcpz.jpg"
-  },
-  {
-    "category": "Hard tools",
-    "name": "",
-    "price": null,
-    "discountedPrice": null,
-    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583785/pqugv8jjtzy2anqxe255.jpg"
-  },
-  {
-    "category": "Hard tools",
-    "name": "",
-    "price": null,
+    "name": "كاميرك 4K mC1",
+    "price": 270,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583784/ig0h827p76ummup2ius2.jpg"
   },
@@ -881,8 +853,8 @@ const products = [
   },
   {
     "category": "Hard tools",
-    "name": "",
-    "price": null,
+    "name": "ملزمة RL-601S",
+    "price": 80,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583783/babo5cjgsmd7lfjayiri.jpg"
   }
