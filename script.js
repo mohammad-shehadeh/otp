@@ -509,7 +509,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const totalAmount = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
 
         const message = encodeURIComponent(
-            `*⭐ VEN-DENS ⭐*\n` +
+            `*⭐ shehadeh Center ⭐*\n` +
             `────────────────────────────\n` +
             `🗓️ *التاريخ:* ${date}\n` +
             `⏰ *الوقت:* ${time}\n` +
