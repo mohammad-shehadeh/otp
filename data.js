@@ -19,6 +19,41 @@ const categories = [
 
 const products = [
   {
+    "category": "Hard tools",
+    "name": "طقم ادوات فتح",
+    "price": 20,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1797413701/qrf9ewpzr01d1yxis0xv.jpg"
+  },
+  {
+    "category": "Hard tools",
+    "name": "طقم مفكات 2D",
+    "price": 35,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1797413656/id1lhkeg8vjveopuxh4o.jpg"
+  },
+  {
+    "category": "Hard tools",
+    "name": "ملزمة G-fix",
+    "price": 45,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1797413600/srrwpckymjuh5iyshxci.jpg"
+  },
+  {
+    "category": "Hard tools",
+    "name": "T7000 50ml",
+    "price": 8,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1797413521/wcxrnnqkwiunx5lkyhtl.jpg"
+  },
+  {
+    "category": "Hard tools",
+    "name": "B7000 50ml",
+    "price": 8,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1797413452/mo7f6sghnqbhximncidc.jpg"
+  },
+  {
     "category": "Microscope",
     "name": "مجهر M8t ultra pro6in1",
     "price": 1800,
