@@ -343,7 +343,7 @@ const products = [
   {
     "category": "Hard tools",
     "name": "بكيت شفرة S3",
-    "price": null,
+    "price": 5,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589085/dweewu52vvpr3vlnuvf9.jpg"
   },
@@ -411,179 +411,151 @@ const products = [
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589078/gcg3pprtu31ig272j8u1.jpg"
   },
   {
-    "category": "machine",
-    "name": "جهاز اختبار",
-    "price": 15,
-    "discountedPrice": null,
-    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589078/xlqdg5lpodyrhvbshb0h.jpg"
-  },
-  {
     "category": "Hard tools",
-    "name": "",
+    "name": "مكبس فلكس",
     "price": 20,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589077/wmfpeqspzvkv3tyoltok.jpg"
   },
   {
     "category": "Hard tools",
-    "name": "",
+    "name": "كرسي صيانة",
     "price": 250,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589077/jbl8samssnnlrawwkzau.jpg"
   },
   {
     "category": "machine",
-    "name": "",
+    "name": "جهاز اختبار آمبير",
     "price": null,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589076/npcjnneq40hpufuirifk.jpg"
   },
   {
     "category": "machine",
-    "name": "",
+    "name": "مثقاب متعدد الاستعمالات",
     "price": null,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589076/uns9un5cnsmtspnrwz1d.jpg"
   },
   {
     "category": "Hard tools",
-    "name": "",
+    "name": "تنظيف كاوي 599C",
     "price": null,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589075/jzjnudvraixbxzifnuci.jpg"
   },
   {
     "category": "Hard tools",
-    "name": "",
+    "name": "كفوف يدين حراري",
     "price": null,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796589075/dxv2ixkl9x6b279uptxk.jpg"
   },
   {
     "category": "Microscope",
-    "name": "",
+    "name": "مجهر M9T",
     "price": null,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583980/bxmh9ls8howgta9kmri9.jpg"
   },
   {
     "category": "machine",
-    "name": "",
+    "name": "كاوي H3",
     "price": null,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583963/lrfydfryvshrfeoc5719.jpg"
   },
   {
     "category": "machine",
-    "name": "",
-    "price": null,
-    "discountedPrice": null,
-    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583963/gvdmrx6nfvwbz0qrtss7.jpg"
-  },
-  {
-    "category": "machine",
-    "name": "",
+    "name": "كاوي S3",
     "price": null,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583962/shl3f77akmvnuftqd85d.webp"
   },
   {
     "category": "Liquid tools",
-    "name": "",
+    "name": "بخاخ 530",
     "price": null,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583916/kbfh5zx5ukccxzpty8bm.png"
   },
   {
     "category": "Liquid tools",
-    "name": "",
+    "name": "مادة تنظف كاوي 461A",
     "price": null,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583915/mroipwisvrwlwahvy0lu.jpg"
   },
   {
     "category": "Liquid tools",
-    "name": "",
+    "name": "فلكس RL-223",
     "price": null,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583914/rkrou6pknkkxfrpd1eqz.jpg"
   },
   {
     "category": "Liquid tools",
-    "name": "",
+    "name": "فلكس RL-421",
     "price": null,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583914/l40ilsc8w6ihpdsyfwes.jpg"
   },
   {
     "category": "Liquid tools",
-    "name": "",
+    "name": "فلكس RL-428",
     "price": null,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583913/lrzl6vlagd0w5trdvkoc.jpg"
   },
   {
     "category": "Liquid tools",
-    "name": "",
+    "name": "سوبر جلوا 20 غرام",
     "price": null,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583913/sweqjosbgfmlj4tgpju8.jpg"
   },
   {
     "category": "Liquid tools",
-    "name": "",
+    "name": "فلكس RLWH11",
     "price": null,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583912/kdcjiqivpnrnfnnoufm4.jpg"
   },
   {
     "category": "Hard tools",
-    "name": "",
+    "name": "اختبار مغناطيسي",
     "price": null,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583819/liuzww31hvwxncn7x3ug.jpg"
   },
   {
     "category": "Hard tools",
-    "name": "",
+    "name": "ستاند 24 قسم SS-001B",
     "price": null,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583818/vgizw0d04xwhtc6nkfmo.jpg"
   },
   {
     "category": "Hard tools",
-    "name": "",
+    "name": "انارة مجهر RL-033M",
     "price": null,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583818/kzn5bgbandgu6jgibyor.jpg"
   },
   {
     "category": "Hard tools",
-    "name": "",
+    "name": "مكبس تكسير زجاج",
     "price": null,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583817/kgweizulwwsyyay9lds9.jpg"
   },
   {
     "category": "Hard tools",
-    "name": "",
+    "name": "مفكات ip 17",
     "price": null,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583817/tjoc6i1cn1bhhb5pxfxc.jpg"
-  },
-  {
-    "category": "Hard tools",
-    "name": "",
-    "price": null,
-    "discountedPrice": null,
-    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583816/kcyuoyagvazmfjg71vc2.jpg"
-  },
-  {
-    "category": "Hard tools",
-    "name": "",
-    "price": null,
-    "discountedPrice": null,
-    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583816/zkah5mfkog0x4uqi2wer.jpg"
   },
   {
     "category": "Hard tools",
@@ -716,13 +688,6 @@ const products = [
     "name": "",
     "price": null,
     "discountedPrice": null,
-    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583805/jeecl0yvecxoj6dr0t3j.jpg"
-  },
-  {
-    "category": "Hard tools",
-    "name": "",
-    "price": null,
-    "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583804/ao0do50dm75mmkhqjgu1.jpg"
   },
   {
@@ -731,13 +696,6 @@ const products = [
     "price": null,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583804/mpuco6cwjo3yomjgzedk.jpg"
-  },
-  {
-    "category": "Hard tools",
-    "name": "",
-    "price": null,
-    "discountedPrice": null,
-    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583803/jivkcahkmkfbonooyse9.jpg"
   },
   {
     "category": "Hard tools",
@@ -856,13 +814,6 @@ const products = [
     "name": "",
     "price": null,
     "discountedPrice": null,
-    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583792/sg88z3rl16bv7qxau7qm.jpg"
-  },
-  {
-    "category": "Hard tools",
-    "name": "",
-    "price": null,
-    "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583791/y5co6mqvqp32wmzowcfv.jpg"
   },
   {
@@ -871,13 +822,6 @@ const products = [
     "price": null,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583791/idvx9bf4blqql75yt60c.jpg"
-  },
-  {
-    "category": "Hard tools",
-    "name": "",
-    "price": null,
-    "discountedPrice": null,
-    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583790/sv0zywyebi4dwnj4wy5s.jpg"
   },
   {
     "category": "Hard tools",
