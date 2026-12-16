@@ -40,14 +40,14 @@ const products = [
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1797413600/srrwpckymjuh5iyshxci.jpg"
   },
   {
-    "category": "Hard tools",
+    "category": "Liquid tools",
     "name": "T7000 50ml",
     "price": 8,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1797413521/wcxrnnqkwiunx5lkyhtl.jpg"
   },
   {
-    "category": "Hard tools",
+    "category": "Liquid tools",
     "name": "B7000 50ml",
     "price": 8,
     "discountedPrice": null,
