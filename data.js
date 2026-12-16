@@ -580,22 +580,22 @@ const products = [
   },
   {
     "category": "Hard tools",
-    "name": "",
+    "name": "مخرج 861 ,6mm",
     "price": null,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583813/bufxwqbh2keslyoaoio6.jpg"
   },
   {
     "category": "Hard tools",
-    "name": "",
-    "price": null,
+    "name": "جلدة مجهر RL-004M",
+    "price": 35,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583812/ws8keyr5qakwis3c0etj.jpg"
   },
   {
     "category": "Hard tools",
-    "name": "",
-    "price": null,
+    "name": "راس كاوي SS-210-I",
+    "price": 15,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583812/fpic2cvfkzf0clyl66i1.jpg"
   },
@@ -608,15 +608,8 @@ const products = [
   },
   {
     "category": "Hard tools",
-    "name": "",
-    "price": null,
-    "discountedPrice": null,
-    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583811/hzawrp5c3vl7mgphz04s.jpg"
-  },
-  {
-    "category": "Hard tools",
-    "name": "",
-    "price": null,
+    "name": "شيلد 2mm",
+    "price": 15,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583810/fkts47pvscky1egashnk.jpg"
   },
@@ -636,22 +629,8 @@ const products = [
   },
   {
     "category": "Hard tools",
-    "name": "",
-    "price": null,
-    "discountedPrice": null,
-    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583808/i9w5yvgwcuhc9kfv8wwy.jpg"
-  },
-  {
-    "category": "Hard tools",
-    "name": "",
-    "price": null,
-    "discountedPrice": null,
-    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583808/qcxyrt3jcruq1xd41rgg.jpg"
-  },
-  {
-    "category": "Hard tools",
-    "name": "",
-    "price": null,
+    "name": "شيلد 3.5mm",
+    "price": 15,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583807/qthtjhij139z3skohfzc.jpg"
   },
@@ -671,7 +650,7 @@ const products = [
   },
   {
     "category": "Hard tools",
-    "name": "",
+    "name": "مخرج 861 ,5mm",
     "price": null,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583804/ao0do50dm75mmkhqjgu1.jpg"
@@ -685,15 +664,15 @@ const products = [
   },
   {
     "category": "Hard tools",
-    "name": "",
+    "name": "شبلونات بوردين فردية",
     "price": null,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583802/tivl4qcz4chnbtgoyljf.jpg"
   },
   {
     "category": "Hard tools",
-    "name": "",
-    "price": null,
+    "name": "110ml B-7000",
+    "price": 12,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583801/kek9xsim77po3zjtp25z.jpg"
   },
@@ -706,28 +685,28 @@ const products = [
   },
   {
     "category": "Hard tools",
-    "name": "",
-    "price": null,
+    "name": "جلدة صيانة",
+    "price": 30,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583800/n7v0pbqo7mpfm2g1p2qz.jpg"
   },
   {
     "category": "Hard tools",
-    "name": "",
-    "price": null,
+    "name": "شيلد 1.5mm",
+    "price": 15,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583799/pasbn0b3bnwio4gjs4de.jpg"
   },
   {
     "category": "Hard tools",
-    "name": "",
+    "name": "مخرج 861 ,10mm",
     "price": null,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583799/cex5l6rp6k3levkihoxo.jpg"
   },
   {
     "category": "Hard tools",
-    "name": "",
+    "name": "مكبس RL-062",
     "price": null,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583798/jazp9pkzukqr48ezrl29.jpg"
@@ -748,17 +727,10 @@ const products = [
   },
   {
     "category": "Hard tools",
-    "name": "",
-    "price": null,
+    "name": "عزل حراري",
+    "price": 8,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583796/kshrbuuxbuturgrd6s8s.jpg"
-  },
-  {
-    "category": "Hard tools",
-    "name": "",
-    "price": null,
-    "discountedPrice": null,
-    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583796/rdfm8xf6tpdw35ocbhfg.jpg"
   },
   {
     "category": "Hard tools",
@@ -769,8 +741,8 @@ const products = [
   },
   {
     "category": "Hard tools",
-    "name": "",
-    "price": null,
+    "name": "شيلد 3mm",
+    "price": 15,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583795/djg2v5yes3kikujp3frl.jpg"
   },
@@ -818,7 +790,7 @@ const products = [
   },
   {
     "category": "Hard tools",
-    "name": "",
+    "name": "مخرج 861 ,8mm",
     "price": null,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583788/lwygqmyfqayu5rk3ydfa.jpg"
@@ -846,7 +818,7 @@ const products = [
   },
   {
     "category": "Hard tools",
-    "name": "",
+    "name": "شيلد 2.5mm",
     "price": null,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583784/njdaosgd8xh3zqe9hhjl.jpg"
