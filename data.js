@@ -763,8 +763,8 @@ const products = [
   {
     "category": "Hard tools",
     "name": "عزل حراري",
-    "price": 8,
-    "discountedPrice": null,
+    "price": null,
+    "discountedPrice": 8,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796583796/kshrbuuxbuturgrd6s8s.jpg"
   },
   {
