@@ -20,6 +20,13 @@ const categories = [
 const products = [
   {
     "category": "Hard tools",
+    "name": "جلدة تسخين",
+    "price": 200,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1797942223/j1qslbpyzb37ur6bacsh.webp"
+  },
+  {
+    "category": "Hard tools",
     "name": "RL-091",
     "price": 5,
     "discountedPrice": null,
