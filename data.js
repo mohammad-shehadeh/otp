@@ -20,6 +20,13 @@ const categories = [
 const products = [
   {
     "category": "Hard tools",
+    "name": "RL-091",
+    "price": 5,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1797941430/qyboyyzkthr1ol2qazb2.webp"
+  },
+  {
+    "category": "Hard tools",
     "name": "طقم ادوات فتح",
     "price": 20,
     "discountedPrice": null,
